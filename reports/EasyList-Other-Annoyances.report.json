@@ -1,0 +1,63 @@
+{
+  "id": "ubo-easylist-annoyances",
+  "source_file": "EasyList-Other-Annoyances.txt",
+  "source_name": "EasyList – Other Annoyances",
+  "source_sha256": "a7c5617ba831ba60fb25d2d03e9912aed96342b939b88be39bb322488a9554ae",
+  "source_group": "Nuisances",
+  "source_homepage": "https://github.com/easylist/easylist#fanboy-lists",
+  "source_license": "",
+  "source_title": "EasyList – Annoyances",
+  "source_version": "",
+  "source_url": "https://ublockorigin.github.io/uAssets/thirdparties/easylist-annoyances.txt",
+  "format": "adblock",
+  "converted_at": "2026-12-05T13:15:53+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 4350,
+  "rules_in": 4060,
+  "rules_out": 3539,
+  "coverage_pct": 94.21,
+  "breakdown": {
+    "block": 742,
+    "block_document": 0,
+    "block_cookies": 0,
+    "css_display_none": 2776,
+    "css_selectors": 3063,
+    "ignore_previous_rules": 20,
+    "generichide": 0,
+    "specifichide_domains": 0,
+    "urlblock": 0
+  },
+  "skipped_total": 215,
+  "skipped_reasons": {
+    "scriptlet ou filtrage HTML": 102,
+    "pseudo-classe CSS etendue": 60,
+    "selecteur CSS etendu (#?#)": 53
+  },
+  "notes": {
+    "joker de TLD traduit en if-frame-url (Safari 26+)": 9,
+    "doublon fusionne": 4
+  },
+  "outputs": [
+    {
+      "file": "Webkit-EasyList-Other-Annoyances.json",
+      "rules": 3539,
+      "bytes": 542470
+    }
+  ],
+  "rules_emitted": 3539,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-EasyList-Other-Annoyances.json",
+    "total": 231,
+    "counts": {
+      "scriptlets": 102,
+      "procedural": 129,
+      "styles": 0,
+      "html": 0,
+      "raw_js": 0
+    },
+    "sha256": "1c56f2a8283691ac48d3e53eb5bab19bf817925de2d28f7d1c6094f17f5fdf2d"
+  }
+}

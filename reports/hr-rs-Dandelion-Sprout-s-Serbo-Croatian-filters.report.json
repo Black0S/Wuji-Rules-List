@@ -1,0 +1,62 @@
+{
+  "id": "ubo-hrv-0",
+  "source_file": "hr-rs-Dandelion-Sprout-s-Serbo-Croatian-filters.txt",
+  "source_name": "🇭🇷hr 🇷🇸rs: Dandelion Sprout's Serbo-Croatian filters",
+  "source_sha256": "6d84ca95804f93d6d34ba54b1a28a8f85a07109965b103e2430adfe34b12941e",
+  "source_group": "Régions",
+  "source_homepage": "https://github.com/DandelionSprout/adfilt#readme",
+  "source_license": "",
+  "source_title": "🇭🇷hr 🇷🇸rs: Dandelion Sprout's Serbo-Croatian filters",
+  "source_version": "",
+  "source_url": "https://raw.githubusercontent.com/DandelionSprout/adfilt/master/SerboCroatianList.txt",
+  "format": "adblock",
+  "converted_at": "2026-12-05T13:15:58+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 507,
+  "rules_in": 438,
+  "rules_out": 304,
+  "coverage_pct": 96.8,
+  "breakdown": {
+    "block": 91,
+    "block_document": 0,
+    "block_cookies": 0,
+    "css_display_none": 207,
+    "css_selectors": 328,
+    "ignore_previous_rules": 2,
+    "generichide": 3,
+    "specifichide_domains": 0,
+    "urlblock": 0
+  },
+  "skipped_total": 13,
+  "skipped_reasons": {
+    "selecteur CSS etendu (#?#)": 9,
+    "pseudo-classe CSS etendue": 3,
+    "scriptlet ou filtrage HTML": 1
+  },
+  "notes": {
+    "joker de TLD traduit en if-frame-url (Safari 26+)": 5
+  },
+  "outputs": [
+    {
+      "file": "Webkit-hr-rs-Dandelion-Sprout-s-Serbo-Croatian-filters.json",
+      "rules": 304,
+      "bytes": 49583
+    }
+  ],
+  "rules_emitted": 304,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-hr-rs-Dandelion-Sprout-s-Serbo-Croatian-filters.json",
+    "total": 14,
+    "counts": {
+      "scriptlets": 1,
+      "procedural": 13,
+      "styles": 0,
+      "html": 0,
+      "raw_js": 0
+    },
+    "sha256": "38be0df2a4b6bcaaa5ba8f2166662c9878df5aefafb69e124cac21e944bece8e"
+  }
+}

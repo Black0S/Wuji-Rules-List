@@ -1,0 +1,62 @@
+{
+  "id": "fanboy-social-blocking",
+  "source_file": "EasyList-Social-Widgets.txt",
+  "source_name": "EasyList – Social Widgets",
+  "source_sha256": "fbc14a224e391403b88f6727005a1296a8d21cac41a849f126ac752d810f0bbd",
+  "source_group": "Nuisances",
+  "source_homepage": "https://easylist.to/",
+  "source_license": "",
+  "source_title": "EasyList – Social Widgets",
+  "source_version": "",
+  "source_url": "https://ublockorigin.github.io/uAssets/thirdparties/easylist-social.txt",
+  "format": "adblock",
+  "converted_at": "2026-12-05T13:15:54+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 14119,
+  "rules_in": 13962,
+  "rules_out": 7388,
+  "coverage_pct": 98.68,
+  "breakdown": {
+    "block": 586,
+    "block_document": 0,
+    "block_cookies": 0,
+    "css_display_none": 6719,
+    "css_selectors": 13110,
+    "ignore_previous_rules": 71,
+    "generichide": 11,
+    "specifichide_domains": 0,
+    "urlblock": 0
+  },
+  "skipped_total": 59,
+  "skipped_reasons": {
+    "selecteur CSS etendu (#?#)": 51,
+    "pseudo-classe CSS etendue": 7,
+    "scriptlet ou filtrage HTML": 1
+  },
+  "notes": {
+    "joker de TLD traduit en if-frame-url (Safari 26+)": 2
+  },
+  "outputs": [
+    {
+      "file": "Webkit-EasyList-Social-Widgets.json",
+      "rules": 7388,
+      "bytes": 1272337
+    }
+  ],
+  "rules_emitted": 7388,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-EasyList-Social-Widgets.json",
+    "total": 184,
+    "counts": {
+      "scriptlets": 1,
+      "procedural": 183,
+      "styles": 0,
+      "html": 0,
+      "raw_js": 0
+    },
+    "sha256": "07e3763981ec618b26f7bb043d94c69488500a54db91fe0dbcdb247dd9ff46fb"
+  }
+}

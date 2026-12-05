@@ -1,0 +1,81 @@
+{
+  "id": "ublock-origin-quick-fixes",
+  "source_file": "uBlock-filters-Quick-fixes.txt",
+  "source_name": "uBlock filters – Quick fixes",
+  "source_sha256": "5e5ba82845b450a75b249f3fab8a5ce3765c58e740bb0862688738a0b90a0a60",
+  "source_group": "uBlock Origin",
+  "source_homepage": "https://github.com/uBlockOrigin/uAssets",
+  "source_license": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
+  "source_title": "uBlock₀ filters – Quick fixes",
+  "source_version": "",
+  "source_url": "https://ublockorigin.github.io/uAssets/filters/quick-fixes.txt",
+  "format": "adblock",
+  "converted_at": "2026-12-05T13:16:02+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 517,
+  "rules_in": 330,
+  "rules_out": 105,
+  "coverage_pct": 40.3,
+  "breakdown": {
+    "block": 64,
+    "block_document": 5,
+    "block_cookies": 0,
+    "css_display_none": 20,
+    "css_selectors": 49,
+    "ignore_previous_rules": 11,
+    "generichide": 4,
+    "specifichide_domains": 0,
+    "urlblock": 0
+  },
+  "skipped_total": 222,
+  "skipped_reasons": {
+    "scriptlet ou filtrage HTML": 169,
+    "pseudo-classe CSS etendue": 27,
+    "directive $badfilter (retractation appliquee)": 7,
+    "modificateur non supporte: $redirect-rule": 4,
+    "modificateur non supporte: $uritransform": 4,
+    "modificateur non supporte: $replace": 3,
+    "modificateur non supporte: $header": 3,
+    "ancre `|` en milieu de motif": 2,
+    "assertion de regex (lookahead / lookbehind)": 1,
+    "modificateur non supporte: $strict3p": 1,
+    "erreur de parsing (KeyError)": 1
+  },
+  "notes": {
+    "$domain traduit en if-frame-url (Safari 26+)": 12,
+    "$redirect traduit en blocage (substitut rejoue par Wuji)": 11,
+    "modificateur sans effet sous WebKit: $important": 8,
+    "alternation eclatee en 3 regles": 1,
+    "$denyallow: 29 exception(s) emises apres le blocage": 1,
+    "alternation eclatee en 6 regles": 1,
+    "joker de TLD traduit en if-frame-url (Safari 26+)": 1,
+    "$denyallow: 1 exception(s) emises apres le blocage": 1,
+    "annexe: portee inexprimable (domaine illisible)": 1,
+    "modificateur sans effet sous WebKit: $all": 1,
+    "annexe: ##^responseheader() sans effet dans WebKit": 1
+  },
+  "outputs": [
+    {
+      "file": "Webkit-uBlock-filters-Quick-fixes.json",
+      "rules": 105,
+      "bytes": 26632
+    }
+  ],
+  "rules_emitted": 105,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-uBlock-filters-Quick-fixes.json",
+    "total": 221,
+    "counts": {
+      "scriptlets": 167,
+      "procedural": 37,
+      "styles": 0,
+      "html": 2,
+      "raw_js": 0,
+      "redirects": 15
+    },
+    "sha256": "5a2fe936e055bb797ae4e320431034eff69860da9b53bfb95befd70c8a9428e3"
+  }
+}

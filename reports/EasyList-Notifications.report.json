@@ -1,0 +1,64 @@
+{
+  "id": "ubo-easylist-notifications",
+  "source_file": "EasyList-Notifications.txt",
+  "source_name": "EasyList – Notifications",
+  "source_sha256": "6c3d45988e148a1430312999837a3b9ed6783d6b02ac0594e3be9571ce387b41",
+  "source_group": "Nuisances",
+  "source_homepage": "https://easylist.to/",
+  "source_license": "",
+  "source_title": "EasyList – Notifications",
+  "source_version": "",
+  "source_url": "https://ublockorigin.github.io/uAssets/thirdparties/easylist-notifications.txt",
+  "format": "adblock",
+  "converted_at": "2026-12-05T13:15:53+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 1859,
+  "rules_in": 1694,
+  "rules_out": 1795,
+  "coverage_pct": 90.26,
+  "breakdown": {
+    "block": 478,
+    "block_document": 0,
+    "block_cookies": 0,
+    "css_display_none": 1299,
+    "css_selectors": 1034,
+    "ignore_previous_rules": 17,
+    "generichide": 0,
+    "specifichide_domains": 0,
+    "urlblock": 0
+  },
+  "skipped_total": 153,
+  "skipped_reasons": {
+    "scriptlet ou filtrage HTML": 64,
+    "pseudo-classe CSS etendue": 62,
+    "selecteur CSS etendu (#?#)": 26,
+    "injection de style (non supportee)": 1
+  },
+  "notes": {
+    "joker de TLD traduit en if-frame-url (Safari 26+)": 7,
+    "doublon fusionne": 3
+  },
+  "outputs": [
+    {
+      "file": "Webkit-EasyList-Notifications.json",
+      "rules": 1795,
+      "bytes": 287208
+    }
+  ],
+  "rules_emitted": 1795,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-EasyList-Notifications.json",
+    "total": 162,
+    "counts": {
+      "scriptlets": 64,
+      "procedural": 98,
+      "styles": 0,
+      "html": 0,
+      "raw_js": 0
+    },
+    "sha256": "17c2b38df39fc77648f05fddd2bbad729019a6d15c7c1ef94126fc8b96c93c94"
+  }
+}

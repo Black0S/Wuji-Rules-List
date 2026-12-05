@@ -1,0 +1,63 @@
+{
+  "id": "easylist-lithuania",
+  "source_file": "lt-EasyList-Lithuania.txt",
+  "source_name": "🇱🇹lt: EasyList Lithuania",
+  "source_sha256": "61586b858d0e86b2277cbf24ac006368e4c2576433706dcf8be4c49f730cc517",
+  "source_group": "Régions",
+  "source_homepage": "https://github.com/EasyList-Lithuania/easylist_lithuania",
+  "source_license": "",
+  "source_title": "EasyList Lithuania",
+  "source_version": "4December2026v1",
+  "source_url": "https://raw.githubusercontent.com/EasyList-Lithuania/easylist_lithuania/master/easylistlithuania.txt",
+  "format": "adblock",
+  "converted_at": "2026-12-05T13:15:59+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 1202,
+  "rules_in": 1175,
+  "rules_out": 905,
+  "coverage_pct": 98.04,
+  "breakdown": {
+    "block": 495,
+    "block_document": 0,
+    "block_cookies": 0,
+    "css_display_none": 349,
+    "css_selectors": 597,
+    "ignore_previous_rules": 49,
+    "generichide": 11,
+    "specifichide_domains": 0,
+    "urlblock": 0
+  },
+  "skipped_total": 23,
+  "skipped_reasons": {
+    "scriptlet ou filtrage HTML": 11,
+    "selecteur CSS etendu (#?#)": 9,
+    "pseudo-classe CSS etendue": 3
+  },
+  "notes": {
+    "$redirect traduit en blocage (substitut rejoue par Wuji)": 2
+  },
+  "outputs": [
+    {
+      "file": "Webkit-lt-EasyList-Lithuania.json",
+      "rules": 905,
+      "bytes": 138562
+    }
+  ],
+  "rules_emitted": 905,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-lt-EasyList-Lithuania.json",
+    "total": 25,
+    "counts": {
+      "scriptlets": 11,
+      "procedural": 12,
+      "styles": 0,
+      "html": 0,
+      "raw_js": 0,
+      "redirects": 2
+    },
+    "sha256": "76eeebed63347a89a737ed6c83e74a5bd8d4a7cb3aae7c5d8a561453d1033dea"
+  }
+}

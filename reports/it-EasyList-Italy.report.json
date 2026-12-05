@@ -1,0 +1,61 @@
+{
+  "id": "easylist-italy",
+  "source_file": "it-EasyList-Italy.txt",
+  "source_name": "🇮🇹it: EasyList Italy",
+  "source_sha256": "cc59802b2bff6292732aeb960be72a6323f4de856400d3e2353bf2f3df70d99b",
+  "source_group": "Régions",
+  "source_homepage": "https://forums.lanik.us/viewforum.php?f=96",
+  "source_license": "",
+  "source_title": "EasyList Italy",
+  "source_version": "202612051302",
+  "source_url": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
+  "format": "adblock",
+  "converted_at": "2026-12-05T13:15:59+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 4262,
+  "rules_in": 4212,
+  "rules_out": 4895,
+  "coverage_pct": 99.53,
+  "breakdown": {
+    "block": 1083,
+    "block_document": 0,
+    "block_cookies": 0,
+    "css_display_none": 3722,
+    "css_selectors": 3020,
+    "ignore_previous_rules": 89,
+    "generichide": 0,
+    "specifichide_domains": 0,
+    "urlblock": 0
+  },
+  "skipped_total": 26,
+  "skipped_reasons": {
+    "selecteur CSS etendu (#?#)": 26
+  },
+  "notes": {
+    "alternation eclatee en 8 regles": 1,
+    "alternation eclatee en 9 regles": 1
+  },
+  "outputs": [
+    {
+      "file": "Webkit-it-EasyList-Italy.json",
+      "rules": 4895,
+      "bytes": 747913
+    }
+  ],
+  "rules_emitted": 4895,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-it-EasyList-Italy.json",
+    "total": 35,
+    "counts": {
+      "scriptlets": 0,
+      "procedural": 35,
+      "styles": 0,
+      "html": 0,
+      "raw_js": 0
+    },
+    "sha256": "19b85f4f5a8ed7b926ac7b9dcd57127f9d86f539427b346be8da01fccaf19735"
+  }
+}

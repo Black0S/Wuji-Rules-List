@@ -1,0 +1,70 @@
+{
+  "id": "easylist-germany",
+  "source_file": "de-ch-at-EasyList-Germany.txt",
+  "source_name": "🇩🇪de 🇨🇭ch 🇦🇹at: EasyList Germany",
+  "source_sha256": "0f8744886fde9c1203917f2328ab294eeb56704abbe83d4735469ecfb6fb4c1a",
+  "source_group": "Régions",
+  "source_homepage": "https://forums.lanik.us/viewforum.php?f=90",
+  "source_license": "",
+  "source_title": "EasyList Germany",
+  "source_version": "202612021703",
+  "source_url": "https://easylist.to/easylistgermany/easylistgermany.txt",
+  "format": "adblock",
+  "converted_at": "2026-12-05T13:15:58+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 6105,
+  "rules_in": 6051,
+  "rules_out": 5464,
+  "coverage_pct": 97.21,
+  "breakdown": {
+    "block": 2150,
+    "block_document": 0,
+    "block_cookies": 0,
+    "css_display_none": 3149,
+    "css_selectors": 3568,
+    "ignore_previous_rules": 129,
+    "generichide": 35,
+    "specifichide_domains": 0,
+    "urlblock": 0
+  },
+  "skipped_total": 141,
+  "skipped_reasons": {
+    "selecteur CSS etendu (#?#)": 127,
+    "injection de style (non supportee)": 6,
+    "modificateur inconnu: $rewrite": 4,
+    "modificateur non supporte: $genericblock": 2,
+    "modificateur non supporte: $csp": 1,
+    "pseudo-classe CSS etendue": 1
+  },
+  "notes": {
+    "joker de TLD traduit en if-frame-url (Safari 26+)": 43,
+    "alternation eclatee en 8 regles": 1,
+    "alternation eclatee en 2 regles": 1,
+    "alternation eclatee en 10 regles": 1,
+    "doublon fusionne": 1
+  },
+  "outputs": [
+    {
+      "file": "Webkit-de-ch-at-EasyList-Germany.json",
+      "rules": 5464,
+      "bytes": 879789
+    }
+  ],
+  "rules_emitted": 5464,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-de-ch-at-EasyList-Germany.json",
+    "total": 179,
+    "counts": {
+      "scriptlets": 0,
+      "procedural": 172,
+      "styles": 6,
+      "html": 0,
+      "raw_js": 0,
+      "csp": 1
+    },
+    "sha256": "a34b22e035b8d435e56264c800271bd450b1340c5530ccdd7856e2756e3613e4"
+  }
+}
