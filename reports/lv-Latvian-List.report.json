@@ -1,0 +1,61 @@
+{
+  "id": "latvian",
+  "source_file": "lv-Latvian-List.txt",
+  "source_name": "🇱🇻lv: Latvian List",
+  "source_sha256": "79f3f354ca993c425221888d8351f621818ebc2ea299a64aa881bc73de376d84",
+  "source_group": "Régions",
+  "source_homepage": "https://github.com/Latvian-List/adblock-latvian",
+  "source_license": "",
+  "source_title": "Latvian List",
+  "source_version": "202612071134",
+  "source_url": "https://raw.githubusercontent.com/Latvian-List/adblock-latvian/master/lists/latvian-list.txt",
+  "format": "adblock",
+  "converted_at": "2026-12-12T19:34:07+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 475,
+  "rules_in": 439,
+  "rules_out": 287,
+  "coverage_pct": 94.99,
+  "breakdown": {
+    "block": 181,
+    "block_document": 0,
+    "block_cookies": 0,
+    "css_display_none": 88,
+    "css_selectors": 219,
+    "ignore_previous_rules": 17,
+    "generichide": 0,
+    "specifichide_domains": 0,
+    "urlblock": 0
+  },
+  "skipped_total": 10,
+  "skipped_reasons": {
+    "scriptlet ou filtrage HTML": 5,
+    "selecteur CSS etendu (#?#)": 3,
+    "pseudo-classe CSS etendue": 1,
+    "regle cosmetique entierement exceptee": 1
+  },
+  "notes": {},
+  "outputs": [
+    {
+      "file": "Webkit-lv-Latvian-List.json",
+      "rules": 287,
+      "bytes": 42733
+    }
+  ],
+  "rules_emitted": 287,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-lv-Latvian-List.json",
+    "total": 21,
+    "counts": {
+      "scriptlets": 5,
+      "procedural": 16,
+      "styles": 0,
+      "html": 0,
+      "raw_js": 0
+    },
+    "sha256": "6d766666d2e14444d0829b75897f51e1383d06cdad61f60b108ab589cb4dcf51"
+  }
+}

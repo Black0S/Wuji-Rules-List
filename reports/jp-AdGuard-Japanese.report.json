@@ -1,0 +1,83 @@
+{
+  "id": "adguard-japanese",
+  "source_file": "jp-AdGuard-Japanese.txt",
+  "source_name": "🇯🇵jp: AdGuard Japanese",
+  "source_sha256": "dec4429f0015264b11212c9d6c8a3cd8cd61b73f10537ed421354e53b5d018b2",
+  "source_group": "Régions",
+  "source_homepage": "https://github.com/AdguardTeam/AdguardFilters#adguard-filters",
+  "source_license": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
+  "source_title": "AdGuard Japanese filter",
+  "source_version": "2.0.79.23",
+  "source_url": "https://filters.adtidy.org/extension/ublock/filters/7.txt",
+  "format": "adblock",
+  "converted_at": "2026-12-12T19:34:07+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 13128,
+  "rules_in": 12391,
+  "rules_out": 10086,
+  "coverage_pct": 88.64,
+  "breakdown": {
+    "block": 1742,
+    "block_document": 222,
+    "block_cookies": 0,
+    "css_display_none": 7777,
+    "css_selectors": 8676,
+    "ignore_previous_rules": 303,
+    "generichide": 41,
+    "specifichide_domains": 0,
+    "urlblock": 0
+  },
+  "skipped_total": 1276,
+  "skipped_reasons": {
+    "pseudo-classe CSS etendue": 987,
+    "scriptlet ou filtrage HTML": 215,
+    "modificateur non supporte: $to": 49,
+    "modificateur non supporte: $redirect-rule": 9,
+    "assertion de regex (lookahead / lookbehind)": 5,
+    "domaine cosmetique non exprimable (joker de TLD)": 4,
+    "modificateur non supporte: $removeparam": 2,
+    "modificateur inconnu: $_": 2,
+    "injection de style (non supportee)": 1,
+    "regex hors du sous-ensemble WebKit": 1,
+    "joker de TLD avec exclusion": 1
+  },
+  "notes": {
+    "$redirect traduit en blocage (substitut rejoue par Wuji)": 41,
+    "modificateur sans effet sous WebKit: $all": 24,
+    "joker de TLD traduit en if-frame-url (Safari 26+)": 18,
+    "modificateur sans effet sous WebKit: $important": 15,
+    "domaine ignore (joker) dans une regle cosmetique": 4,
+    "annexe: portee inexprimable (domaine illisible)": 4,
+    "alternation eclatee en 3 regles": 2,
+    "alternation eclatee en 4 regles": 2,
+    "alternation eclatee en 2 regles": 2,
+    "$denyallow: 4 exception(s) emises apres le blocage": 1,
+    "doublon fusionne": 1,
+    "vers l'annexe: joker de TLD avec exclusion": 1
+  },
+  "outputs": [
+    {
+      "file": "Webkit-jp-AdGuard-Japanese.json",
+      "rules": 10086,
+      "bytes": 1778181
+    }
+  ],
+  "rules_emitted": 10086,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-jp-AdGuard-Japanese.json",
+    "total": 1402,
+    "counts": {
+      "scriptlets": 215,
+      "procedural": 1135,
+      "styles": 0,
+      "html": 0,
+      "raw_js": 0,
+      "redirects": 50,
+      "removeparams": 2
+    },
+    "sha256": "5de6b8822a0a58d4bd12395ba7b9a809415b1aa4514a8673e2046c0c7b5fc6fd"
+  }
+}

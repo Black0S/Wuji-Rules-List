@@ -1,0 +1,73 @@
+{
+  "id": "adguard-cookie-notices",
+  "source_file": "AdGuard-Cookie-Notices.txt",
+  "source_name": "AdGuard – Cookie Notices",
+  "source_sha256": "c186ed0ed6904449c9848c38f1232f344a90e0cc6c7667a5cfd3bd8069bfc6de",
+  "source_group": "Nuisances",
+  "source_homepage": "https://github.com/AdguardTeam/AdguardFilters#adguard-filters",
+  "source_license": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
+  "source_title": "AdGuard Cookie Notices filter",
+  "source_version": "2.1.1.84",
+  "source_url": "https://filters.adtidy.org/extension/ublock/filters/18.txt",
+  "format": "adblock",
+  "converted_at": "2026-12-12T19:34:00+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 24147,
+  "rules_in": 21002,
+  "rules_out": 21953,
+  "coverage_pct": 71.3,
+  "breakdown": {
+    "block": 1348,
+    "block_document": 0,
+    "block_cookies": 0,
+    "css_display_none": 19018,
+    "css_selectors": 12040,
+    "ignore_previous_rules": 1586,
+    "generichide": 0,
+    "specifichide_domains": 0,
+    "urlblock": 0
+  },
+  "skipped_total": 4690,
+  "skipped_reasons": {
+    "pseudo-classe CSS etendue": 3358,
+    "scriptlet ou filtrage HTML": 1318,
+    "injection de style (non supportee)": 5,
+    "regle cosmetique entierement exceptee": 4,
+    "joker de TLD avec exclusion": 2,
+    "inclusions et exclusions de domaine": 2,
+    "repetition de `.` trop longue pour WebKit": 1
+  },
+  "notes": {
+    "joker de TLD traduit en if-frame-url (Safari 26+)": 152,
+    "modificateur sans effet sous WebKit: $important": 22,
+    "$redirect traduit en blocage (substitut rejoue par Wuji)": 13,
+    "$domain traduit en if-frame-url (Safari 26+)": 13,
+    "doublon fusionne": 2,
+    "vers l'annexe: joker de TLD avec exclusion": 2,
+    "vers l'annexe: inclusions et exclusions de domaine": 2
+  },
+  "outputs": [
+    {
+      "file": "Webkit-AdGuard-Cookie-Notices.json",
+      "rules": 21953,
+      "bytes": 3783598
+    }
+  ],
+  "rules_emitted": 21953,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-AdGuard-Cookie-Notices.json",
+    "total": 6034,
+    "counts": {
+      "scriptlets": 1318,
+      "procedural": 4703,
+      "styles": 0,
+      "html": 0,
+      "raw_js": 0,
+      "redirects": 13
+    },
+    "sha256": "599bfe2c3eb0422505457f842e0d2f87132f14c6beaed089094833c35c9870f4"
+  }
+}

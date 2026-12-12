@@ -1,0 +1,2286 @@
+{
+  "generated_at": "2026-12-12T19:34:18+00:00",
+  "generator": "convert_webkit.py",
+  "profile": "Safari 26+",
+  "schema": 2,
+  "note": "Les chemins de `files[].file` et de `extended_file` sont relatifs a la racine de ce catalogue. `rules_unique` compte les regles distinctes; `rules_emitted` les additionne par fichier et inclut donc les exceptions repliquees dans chaque tranche d'une liste decoupee.",
+  "totals": {
+    "lists": 68,
+    "lists_unpublished": 2,
+    "files": 69,
+    "rules_in": 838066,
+    "rules_unique": 745258,
+    "rules_emitted": 745258,
+    "skipped": 58121,
+    "extended": 64041
+  },
+  "lists": [
+    {
+      "id": "adguard-base",
+      "name": "AdGuard – Ads",
+      "source": "AdGuard-Ads.txt",
+      "source_sha256": "e64489313ab9e1763f690013da7e7d95782f7f65185a84f54600871bb078439a",
+      "version": "2.5.11.11",
+      "group": "Publicités",
+      "homepage": "https://github.com/AdguardTeam/AdguardFilters#adguard-filters",
+      "license": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
+      "converted_at": "2026-12-12T19:34:02+00:00",
+      "rules_in": 57340,
+      "rules_unique": 44662,
+      "rules_emitted": 44662,
+      "skipped": 7802,
+      "coverage_pct": 84.67,
+      "capabilities": {
+        "network": 21436,
+        "cosmetic": 19674,
+        "procedural": 4231,
+        "styles": 0,
+        "scriptlets": 4432,
+        "redirects": 733
+      },
+      "files": [
+        {
+          "file": "Webkit-AdGuard-Ads.json",
+          "rules": 44662,
+          "bytes": 7925694
+        }
+      ],
+      "extended_file": "extended/Extended-AdGuard-Ads.json",
+      "extended_sha256": "8a182b12c4ce064749275b176849890d7dcb64368523dc509c8297dfe82fc849"
+    },
+    {
+      "id": "adguard-cookie-notices",
+      "name": "AdGuard – Cookie Notices",
+      "source": "AdGuard-Cookie-Notices.txt",
+      "source_sha256": "c186ed0ed6904449c9848c38f1232f344a90e0cc6c7667a5cfd3bd8069bfc6de",
+      "version": "2.1.1.84",
+      "group": "Nuisances",
+      "homepage": "https://github.com/AdguardTeam/AdguardFilters#adguard-filters",
+      "license": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
+      "converted_at": "2026-12-12T19:34:00+00:00",
+      "rules_in": 21002,
+      "rules_unique": 21953,
+      "rules_emitted": 21953,
+      "skipped": 4690,
+      "coverage_pct": 71.3,
+      "capabilities": {
+        "network": 1348,
+        "cosmetic": 19018,
+        "procedural": 4703,
+        "styles": 0,
+        "scriptlets": 1318,
+        "redirects": 13
+      },
+      "files": [
+        {
+          "file": "Webkit-AdGuard-Cookie-Notices.json",
+          "rules": 21953,
+          "bytes": 3783598
+        }
+      ],
+      "extended_file": "extended/Extended-AdGuard-Cookie-Notices.json",
+      "extended_sha256": "599bfe2c3eb0422505457f842e0d2f87132f14c6beaed089094833c35c9870f4"
+    },
+    {
+      "id": "adguard-mobile-ads",
+      "name": "AdGuard – Mobile Ads",
+      "source": "AdGuard-Mobile-Ads.txt",
+      "source_sha256": "9b979857fa5b72f9c26c4935bdeb722dd53b9336074b645a1cf88be28349078e",
+      "version": "2.0.74.4",
+      "group": "Publicités",
+      "homepage": "https://github.com/AdguardTeam/AdguardFilters#adguard-filters",
+      "license": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
+      "converted_at": "2026-12-12T19:34:00+00:00",
+      "rules_in": 8034,
+      "rules_unique": 7338,
+      "rules_emitted": 7338,
+      "skipped": 684,
+      "coverage_pct": 90.89,
+      "capabilities": {
+        "network": 1377,
+        "cosmetic": 5809,
+        "procedural": 636,
+        "styles": 0,
+        "scriptlets": 95,
+        "redirects": 19
+      },
+      "files": [
+        {
+          "file": "Webkit-AdGuard-Mobile-Ads.json",
+          "rules": 7338,
+          "bytes": 1305403
+        }
+      ],
+      "extended_file": "extended/Extended-AdGuard-Mobile-Ads.json",
+      "extended_sha256": "1687b5f2587cd62cc16f40c9d852ca13587f8b14b502cac6bf9e4a517c6a11c2"
+    },
+    {
+      "id": "adguard-mobile-app-banners",
+      "name": "AdGuard – Mobile App Banners",
+      "source": "AdGuard-Mobile-App-Banners.txt",
+      "source_sha256": "a5d9cbf802180e0ba9692fac3bc783c53f748cc6afdab95b7dca5da57dfbf725",
+      "version": "2.0.34.99",
+      "group": "Nuisances",
+      "homepage": "https://github.com/AdguardTeam/AdguardFilters#adguard-filters",
+      "license": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
+      "converted_at": "2026-12-12T19:34:00+00:00",
+      "rules_in": 5599,
+      "rules_unique": 4208,
+      "rules_emitted": 4208,
+      "skipped": 1040,
+      "coverage_pct": 81.28,
+      "capabilities": {
+        "network": 171,
+        "cosmetic": 4029,
+        "procedural": 792,
+        "styles": 0,
+        "scriptlets": 249,
+        "redirects": 0
+      },
+      "files": [
+        {
+          "file": "Webkit-AdGuard-Mobile-App-Banners.json",
+          "rules": 4208,
+          "bytes": 846290
+        }
+      ],
+      "extended_file": "extended/Extended-AdGuard-Mobile-App-Banners.json",
+      "extended_sha256": "3b0bb1f68022b0b4bb02f4a7dfa3c39ee81b729f363f51abb0c0e715a331a149"
+    },
+    {
+      "id": "adguard-other-annoyances",
+      "name": "AdGuard – Other Annoyances",
+      "source": "AdGuard-Other-Annoyances.txt",
+      "source_sha256": "70f4b8956c6487ffc28c9f7ecd631c4a605f2c089c686d7746305e85fc6937f7",
+      "version": "2.0.51.23",
+      "group": "Nuisances",
+      "homepage": "https://github.com/AdguardTeam/AdguardFilters#adguard-filters",
+      "license": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
+      "converted_at": "2026-12-12T19:34:00+00:00",
+      "rules_in": 8613,
+      "rules_unique": 5277,
+      "rules_emitted": 5277,
+      "skipped": 1985,
+      "coverage_pct": 77.1,
+      "capabilities": {
+        "network": 563,
+        "cosmetic": 4709,
+        "procedural": 1051,
+        "styles": 0,
+        "scriptlets": 932,
+        "redirects": 0
+      },
+      "files": [
+        {
+          "file": "Webkit-AdGuard-Other-Annoyances.json",
+          "rules": 5277,
+          "bytes": 1201968
+        }
+      ],
+      "extended_file": "extended/Extended-AdGuard-Other-Annoyances.json",
+      "extended_sha256": "caf87641af385cf3e2791f0f77c94f4cc1c8cc9a5de768b4aa1c32948b4bb481"
+    },
+    {
+      "id": "adguard-popups",
+      "name": "AdGuard – Popup Overlays",
+      "source": "AdGuard-Popup-Overlays.txt",
+      "source_sha256": "c290a42dfab21a7897c24e8d5662dc6a1cc863003fad1f1cc3af9f6b0adf07e5",
+      "version": "2.0.89.72",
+      "group": "Nuisances",
+      "homepage": "https://github.com/AdguardTeam/AdguardFilters#adguard-filters",
+      "license": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
+      "converted_at": "2026-12-12T19:34:01+00:00",
+      "rules_in": 22904,
+      "rules_unique": 19213,
+      "rules_emitted": 19213,
+      "skipped": 4551,
+      "coverage_pct": 79.04,
+      "capabilities": {
+        "network": 1594,
+        "cosmetic": 16976,
+        "procedural": 3685,
+        "styles": 0,
+        "scriptlets": 1095,
+        "redirects": 69
+      },
+      "files": [
+        {
+          "file": "Webkit-AdGuard-Popup-Overlays.json",
+          "rules": 19213,
+          "bytes": 3471456
+        }
+      ],
+      "extended_file": "extended/Extended-AdGuard-Popup-Overlays.json",
+      "extended_sha256": "9fd9bbeb5b6185a5c7e43770a5dd0c1b7b3ba618bf60dc5152e909ab703a14ac"
+    },
+    {
+      "id": "adguard-social-media",
+      "name": "AdGuard – Social Widgets",
+      "source": "AdGuard-Social-Widgets.txt",
+      "source_sha256": "f6a46c2de57a2284bd94a0a2a1cfbf1580c346937e14d592a4375803ed42724e",
+      "version": "2.1.36.46",
+      "group": "Nuisances",
+      "homepage": "https://github.com/AdguardTeam/AdguardFilters#adguard-filters",
+      "license": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
+      "converted_at": "2026-12-12T19:34:01+00:00",
+      "rules_in": 16710,
+      "rules_unique": 17717,
+      "rules_emitted": 17717,
+      "skipped": 878,
+      "coverage_pct": 93.0,
+      "capabilities": {
+        "network": 478,
+        "cosmetic": 17087,
+        "procedural": 1141,
+        "styles": 0,
+        "scriptlets": 25,
+        "redirects": 1
+      },
+      "files": [
+        {
+          "file": "Webkit-AdGuard-Social-Widgets.json",
+          "rules": 17717,
+          "bytes": 3106884
+        }
+      ],
+      "extended_file": "extended/Extended-AdGuard-Social-Widgets.json",
+      "extended_sha256": "a15b6d338603a996c1dfefd213b3fdaa3aab46f08b98102782d48d79a9a8fe31"
+    },
+    {
+      "id": "adguard-widgets",
+      "name": "AdGuard – Widgets",
+      "source": "AdGuard-Widgets.txt",
+      "source_sha256": "b07092eca014781ddfafb460fc4011907abdb6ac95522b13b41b693db914fdd2",
+      "version": "2.0.15.93",
+      "group": "Nuisances",
+      "homepage": "https://github.com/AdguardTeam/AdguardFilters#adguard-filters",
+      "license": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
+      "converted_at": "2026-12-12T19:34:01+00:00",
+      "rules_in": 2777,
+      "rules_unique": 2439,
+      "rules_emitted": 2439,
+      "skipped": 143,
+      "coverage_pct": 94.78,
+      "capabilities": {
+        "network": 828,
+        "cosmetic": 1575,
+        "procedural": 133,
+        "styles": 0,
+        "scriptlets": 9,
+        "redirects": 1
+      },
+      "files": [
+        {
+          "file": "Webkit-AdGuard-Widgets.json",
+          "rules": 2439,
+          "bytes": 398859
+        }
+      ],
+      "extended_file": "extended/Extended-AdGuard-Widgets.json",
+      "extended_sha256": "78913cd8687d3e8641d29af5714bbd87f69c143c92dd7461c02ec158ab2c5e96"
+    },
+    {
+      "id": "ublock-origin-block-outsider-intrusion-into-lan",
+      "name": "Block Outsider Intrusion into LAN",
+      "source": "Block-Outsider-Intrusion-into-LAN.txt",
+      "source_sha256": "328e63df0e233f18d61284f53a71a8c646076f66264a3957183b736ae7bcad13",
+      "version": "",
+      "group": "Confidentialité",
+      "homepage": "https://github.com/uBlockOrigin/uAssets",
+      "license": "",
+      "converted_at": "2026-12-12T19:34:01+00:00",
+      "rules_in": 94,
+      "rules_unique": 96,
+      "rules_emitted": 96,
+      "skipped": 5,
+      "coverage_pct": 101.06,
+      "capabilities": {
+        "network": 72,
+        "cosmetic": 0,
+        "procedural": 0,
+        "styles": 0,
+        "scriptlets": 0,
+        "redirects": 0
+      },
+      "files": [
+        {
+          "file": "Webkit-Block-Outsider-Intrusion-into-LAN.json",
+          "rules": 96,
+          "bytes": 18868
+        }
+      ],
+      "extended_file": null,
+      "extended_sha256": ""
+    },
+    {
+      "id": "ubo-dpollock-0",
+      "name": "Dan Pollock’s hosts file",
+      "source": "Dan-Pollock-s-hosts-file.txt",
+      "source_sha256": "8a53f5af39df4b2aeb8da4e74f220bdd23f2da037a66da9b276e1829066e4227",
+      "version": "",
+      "group": "Polyvalentes",
+      "homepage": "https://someonewhocares.org/hosts/",
+      "license": "",
+      "converted_at": "2026-12-12T19:34:01+00:00",
+      "rules_in": 13120,
+      "rules_unique": 13121,
+      "rules_emitted": 13121,
+      "skipped": 0,
+      "coverage_pct": 100.0,
+      "capabilities": {
+        "network": 13120,
+        "cosmetic": 0,
+        "procedural": 0,
+        "styles": 0,
+        "scriptlets": 0,
+        "redirects": 0
+      },
+      "files": [
+        {
+          "file": "Webkit-Dan-Pollock-s-hosts-file.json",
+          "rules": 13121,
+          "bytes": 1504576
+        }
+      ],
+      "extended_file": null,
+      "extended_sha256": ""
+    },
+    {
+      "id": "ubo-fanboy-ai-suggestions",
+      "name": "EasyList – AI Widgets",
+      "source": "EasyList-AI-Widgets.txt",
+      "source_sha256": "21fc8c2bd0c61a24f6146bb923377d357d26f29c066b7f1ca02790da365793ba",
+      "version": "",
+      "group": "Nuisances",
+      "homepage": "https://github.com/easylist/easylist#fanboy-lists",
+      "license": "",
+      "converted_at": "2026-12-12T19:34:01+00:00",
+      "rules_in": 296,
+      "rules_unique": 188,
+      "rules_emitted": 188,
+      "skipped": 32,
+      "coverage_pct": 89.19,
+      "capabilities": {
+        "network": 32,
+        "cosmetic": 155,
+        "procedural": 32,
+        "styles": 0,
+        "scriptlets": 0,
+        "redirects": 0
+      },
+      "files": [
+        {
+          "file": "Webkit-EasyList-AI-Widgets.json",
+          "rules": 188,
+          "bytes": 32603
+        }
+      ],
+      "extended_file": "extended/Extended-EasyList-AI-Widgets.json",
+      "extended_sha256": "937a1430b04939cff0f4cf46baf4ded6501c58ffe3d67916a067ae5acd6cc207"
+    },
+    {
+      "id": "ubo-easylist-chat",
+      "name": "EasyList – Chat Widgets",
+      "source": "EasyList-Chat-Widgets.txt",
+      "source_sha256": "7a7edfe85e871bef9abfb8405103c095ed93f5d8f48a7214ad411186766af0e3",
+      "version": "",
+      "group": "Nuisances",
+      "homepage": "https://github.com/easylist/easylist#fanboy-lists",
+      "license": "",
+      "converted_at": "2026-12-12T19:34:01+00:00",
+      "rules_in": 289,
+      "rules_unique": 269,
+      "rules_emitted": 269,
+      "skipped": 0,
+      "coverage_pct": 100.0,
+      "capabilities": {
+        "network": 252,
+        "cosmetic": 16,
+        "procedural": 0,
+        "styles": 0,
+        "scriptlets": 0,
+        "redirects": 0
+      },
+      "files": [
+        {
+          "file": "Webkit-EasyList-Chat-Widgets.json",
+          "rules": 269,
+          "bytes": 37260
+        }
+      ],
+      "extended_file": null,
+      "extended_sha256": ""
+    },
+    {
+      "id": "easylist-cookie",
+      "name": "EasyList – Cookie Notices",
+      "source": "EasyList-Cookie-Notices.txt",
+      "source_sha256": "d2f90b564a8c94d7517743a29a13da70d4d417fb03da0663b0005cc221643090",
+      "version": "",
+      "group": "Nuisances",
+      "homepage": "https://github.com/easylist/easylist#fanboy-lists",
+      "license": "",
+      "converted_at": "2026-12-12T19:34:03+00:00",
+      "rules_in": 28248,
+      "rules_unique": 22533,
+      "rules_emitted": 22533,
+      "skipped": 2697,
+      "coverage_pct": 89.45,
+      "capabilities": {
+        "network": 1689,
+        "cosmetic": 20420,
+        "procedural": 504,
+        "styles": 2,
+        "scriptlets": 2469,
+        "redirects": 0
+      },
+      "files": [
+        {
+          "file": "Webkit-EasyList-Cookie-Notices.json",
+          "rules": 22533,
+          "bytes": 3759629
+        }
+      ],
+      "extended_file": "extended/Extended-EasyList-Cookie-Notices.json",
+      "extended_sha256": "a56890030de0e587bb61e684638b5fe75bbba24da00f519b549a67a602e70bdf"
+    },
+    {
+      "id": "ubo-easylist-newsletters",
+      "name": "EasyList – Newsletter Notices",
+      "source": "EasyList-Newsletter-Notices.txt",
+      "source_sha256": "faec434142e0fc535613bc6ff0630ffe42311e962a984393106ad8045ee0704c",
+      "version": "",
+      "group": "Nuisances",
+      "homepage": "https://easylist.to/",
+      "license": "",
+      "converted_at": "2026-12-12T19:34:02+00:00",
+      "rules_in": 6120,
+      "rules_unique": 6402,
+      "rules_emitted": 6402,
+      "skipped": 577,
+      "coverage_pct": 90.49,
+      "capabilities": {
+        "network": 184,
+        "cosmetic": 6208,
+        "procedural": 477,
+        "styles": 0,
+        "scriptlets": 104,
+        "redirects": 0
+      },
+      "files": [
+        {
+          "file": "Webkit-EasyList-Newsletter-Notices.json",
+          "rules": 6402,
+          "bytes": 1032463
+        }
+      ],
+      "extended_file": "extended/Extended-EasyList-Newsletter-Notices.json",
+      "extended_sha256": "97f93aa75219b163b9067545dc3766a587c58a2919db372613dee00c5e87cfdc"
+    },
+    {
+      "id": "ubo-easylist-notifications",
+      "name": "EasyList – Notifications",
+      "source": "EasyList-Notifications.txt",
+      "source_sha256": "adf784d0994907c4bc5254c6fdcdb1b9cf9b3ef6ffc7103bc5502249c382a441",
+      "version": "",
+      "group": "Nuisances",
+      "homepage": "https://easylist.to/",
+      "license": "",
+      "converted_at": "2026-12-12T19:34:02+00:00",
+      "rules_in": 1696,
+      "rules_unique": 1795,
+      "rules_emitted": 1795,
+      "skipped": 153,
+      "coverage_pct": 90.27,
+      "capabilities": {
+        "network": 478,
+        "cosmetic": 1299,
+        "procedural": 98,
+        "styles": 0,
+        "scriptlets": 64,
+        "redirects": 0
+      },
+      "files": [
+        {
+          "file": "Webkit-EasyList-Notifications.json",
+          "rules": 1795,
+          "bytes": 287316
+        }
+      ],
+      "extended_file": "extended/Extended-EasyList-Notifications.json",
+      "extended_sha256": "17c2b38df39fc77648f05fddd2bbad729019a6d15c7c1ef94126fc8b96c93c94"
+    },
+    {
+      "id": "ubo-easylist-annoyances",
+      "name": "EasyList – Other Annoyances",
+      "source": "EasyList-Other-Annoyances.txt",
+      "source_sha256": "a7c5617ba831ba60fb25d2d03e9912aed96342b939b88be39bb322488a9554ae",
+      "version": "",
+      "group": "Nuisances",
+      "homepage": "https://github.com/easylist/easylist#fanboy-lists",
+      "license": "",
+      "converted_at": "2026-12-12T19:34:02+00:00",
+      "rules_in": 4060,
+      "rules_unique": 3539,
+      "rules_emitted": 3539,
+      "skipped": 215,
+      "coverage_pct": 94.21,
+      "capabilities": {
+        "network": 742,
+        "cosmetic": 2776,
+        "procedural": 129,
+        "styles": 0,
+        "scriptlets": 102,
+        "redirects": 0
+      },
+      "files": [
+        {
+          "file": "Webkit-EasyList-Other-Annoyances.json",
+          "rules": 3539,
+          "bytes": 542470
+        }
+      ],
+      "extended_file": "extended/Extended-EasyList-Other-Annoyances.json",
+      "extended_sha256": "1c56f2a8283691ac48d3e53eb5bab19bf817925de2d28f7d1c6094f17f5fdf2d"
+    },
+    {
+      "id": "fanboy-social-blocking",
+      "name": "EasyList – Social Widgets",
+      "source": "EasyList-Social-Widgets.txt",
+      "source_sha256": "99ad77f8c932f87047a87353a3c42d7bbe846fd7dbae02b2a31ab2de0c530f80",
+      "version": "",
+      "group": "Nuisances",
+      "homepage": "https://easylist.to/",
+      "license": "",
+      "converted_at": "2026-12-12T19:34:02+00:00",
+      "rules_in": 13968,
+      "rules_unique": 7393,
+      "rules_emitted": 7393,
+      "skipped": 59,
+      "coverage_pct": 98.68,
+      "capabilities": {
+        "network": 586,
+        "cosmetic": 6724,
+        "procedural": 183,
+        "styles": 0,
+        "scriptlets": 1,
+        "redirects": 0
+      },
+      "files": [
+        {
+          "file": "Webkit-EasyList-Social-Widgets.json",
+          "rules": 7393,
+          "bytes": 1273154
+        }
+      ],
+      "extended_file": "extended/Extended-EasyList-Social-Widgets.json",
+      "extended_sha256": "07e3763981ec618b26f7bb043d94c69488500a54db91fe0dbcdb247dd9ff46fb"
+    },
+    {
+      "id": "easylist",
+      "name": "EasyList",
+      "source": "EasyList.txt",
+      "source_sha256": "1b45b4256e393c3ec390f27731cfdd2b8644869b5a5496c6ae37a704400ae503",
+      "version": "",
+      "group": "Publicités",
+      "homepage": "https://easylist.to/",
+      "license": "",
+      "converted_at": "2026-12-12T19:34:05+00:00",
+      "rules_in": 83108,
+      "rules_unique": 69012,
+      "rules_emitted": 69012,
+      "skipped": 369,
+      "coverage_pct": 99.18,
+      "capabilities": {
+        "network": 57448,
+        "cosmetic": 10813,
+        "procedural": 637,
+        "styles": 44,
+        "scriptlets": 0,
+        "redirects": 0
+      },
+      "files": [
+        {
+          "file": "Webkit-EasyList.json",
+          "rules": 69012,
+          "bytes": 8841172
+        }
+      ],
+      "extended_file": "extended/Extended-EasyList.json",
+      "extended_sha256": "7db10e19f7c5330fafa95b6f44e93354c375a097a255888403afe722a98a41a3"
+    },
+    {
+      "id": "easyprivacy",
+      "name": "EasyPrivacy",
+      "source": "EasyPrivacy.txt",
+      "source_sha256": "c54f6eb6305956985dacb0b5cf01c75d67dffdbbe453397da26d493fc9f9b627",
+      "version": "",
+      "group": "Confidentialité",
+      "homepage": "https://easylist.to/",
+      "license": "",
+      "converted_at": "2026-12-12T19:34:04+00:00",
+      "rules_in": 57021,
+      "rules_unique": 56963,
+      "rules_emitted": 56963,
+      "skipped": 54,
+      "coverage_pct": 99.9,
+      "capabilities": {
+        "network": 56103,
+        "cosmetic": 1,
+        "procedural": 4,
+        "styles": 0,
+        "scriptlets": 44,
+        "redirects": 30
+      },
+      "files": [
+        {
+          "file": "Webkit-EasyPrivacy.json",
+          "rules": 56963,
+          "bytes": 6743954
+        }
+      ],
+      "extended_file": "extended/Extended-EasyPrivacy.json",
+      "extended_sha256": "3650385e5abaaf8ee0dcc1f1287974da8ea06262a5b12c3c0b5961308a086221"
+    },
+    {
+      "id": "fanboy-anti-facebook",
+      "name": "Fanboy – Anti-Facebook",
+      "source": "Fanboy-Anti-Facebook.txt",
+      "source_sha256": "b1f9147f16434576147939a0fb0583ef168a6ec50c1d323f22764fc017dc9901",
+      "version": "",
+      "group": "Nuisances",
+      "homepage": "https://github.com/ryanbr/fanboy-adblock/issues",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "converted_at": "2026-12-12T19:34:03+00:00",
+      "rules_in": 69,
+      "rules_unique": 70,
+      "rules_emitted": 70,
+      "skipped": 0,
+      "coverage_pct": 100.0,
+      "capabilities": {
+        "network": 39,
+        "cosmetic": 1,
+        "procedural": 0,
+        "styles": 0,
+        "scriptlets": 0,
+        "redirects": 0
+      },
+      "files": [
+        {
+          "file": "Webkit-Fanboy-Anti-Facebook.json",
+          "rules": 70,
+          "bytes": 11465
+        }
+      ],
+      "extended_file": null,
+      "extended_sha256": ""
+    },
+    {
+      "id": "urlhaus-online",
+      "name": "Online Malicious URL Blocklist",
+      "source": "Online-Malicious-URL-Blocklist.txt",
+      "source_sha256": "22c27dddffd69b68a873f798a1e2112e67287d26d485255b69772138cb5f92a0",
+      "version": "",
+      "group": "Sites malveillants",
+      "homepage": "https://gitlab.com/malware-filter/urlhaus-filter#malicious-url-blocklist",
+      "license": "https://gitlab.com/malware-filter/urlhaus-filter#license",
+      "converted_at": "2026-12-12T19:34:17+00:00",
+      "rules_in": 204293,
+      "rules_unique": 204294,
+      "rules_emitted": 204294,
+      "skipped": 0,
+      "coverage_pct": 100.0,
+      "capabilities": {
+        "network": 204293,
+        "cosmetic": 0,
+        "procedural": 0,
+        "styles": 0,
+        "scriptlets": 0,
+        "redirects": 0
+      },
+      "files": [
+        {
+          "file": "Webkit-Online-Malicious-URL-Blocklist-1.json",
+          "rules": 150000,
+          "bytes": 29718419
+        },
+        {
+          "file": "Webkit-Online-Malicious-URL-Blocklist-2.json",
+          "rules": 54294,
+          "bytes": 10627725
+        }
+      ],
+      "extended_file": null,
+      "extended_sha256": ""
+    },
+    {
+      "id": "peter-lowe-adservers",
+      "name": "Peter Lowe’s Ad and tracking server list",
+      "source": "Peter-Lowe-s-Ad-and-tracking-server-list.txt",
+      "source_sha256": "6b7df7fa2785a7927c9f77fdc30abc3dc294a00e6d233cebdf7fe6fc11e3858b",
+      "version": "",
+      "group": "Polyvalentes",
+      "homepage": "https://pgl.yoyo.org/adservers/",
+      "license": "",
+      "converted_at": "2026-12-12T19:34:05+00:00",
+      "rules_in": 3575,
+      "rules_unique": 3576,
+      "rules_emitted": 3576,
+      "skipped": 0,
+      "coverage_pct": 100.0,
+      "capabilities": {
+        "network": 3575,
+        "cosmetic": 0,
+        "procedural": 0,
+        "styles": 0,
+        "scriptlets": 0,
+        "redirects": 0
+      },
+      "files": [
+        {
+          "file": "Webkit-Peter-Lowe-s-Ad-and-tracking-server-list.json",
+          "rules": 3576,
+          "bytes": 398447
+        }
+      ],
+      "extended_file": null,
+      "extended_sha256": ""
+    },
+    {
+      "id": "ubo-curben-phishing",
+      "name": "Phishing URL Blocklist",
+      "source": "Phishing-URL-Blocklist.txt",
+      "source_sha256": "de1263424e1371fdb8ce2e2c708d154115d508c4c7008f1ab143d153994feb73",
+      "version": "",
+      "group": "Sites malveillants",
+      "homepage": "https://gitlab.com/malware-filter/phishing-filter#phishing-url-blocklist",
+      "license": "https://gitlab.com/malware-filter/phishing-filter#license",
+      "converted_at": "2026-12-12T19:34:06+00:00",
+      "rules_in": 40412,
+      "rules_unique": 40408,
+      "rules_emitted": 40408,
+      "skipped": 5,
+      "coverage_pct": 99.99,
+      "capabilities": {
+        "network": 40407,
+        "cosmetic": 0,
+        "procedural": 0,
+        "styles": 0,
+        "scriptlets": 0,
+        "redirects": 0
+      },
+      "files": [
+        {
+          "file": "Webkit-Phishing-URL-Blocklist.json",
+          "rules": 40408,
+          "bytes": 4932815
+        }
+      ],
+      "extended_file": null,
+      "extended_sha256": ""
+    },
+    {
+      "id": "ubo-alb-0",
+      "name": "🇦🇱al 🇽🇰xk: Adblock List for Albania",
+      "source": "al-xk-Adblock-List-for-Albania.txt",
+      "source_sha256": "9424cee466e41d66bacb5e3e1269e27b63a83100ad30f931d1a7b95052945c82",
+      "version": "",
+      "group": "Régions",
+      "homepage": "https://github.com/AnXh3L0/blocklist",
+      "license": "https://unlicense.org/",
+      "converted_at": "2026-12-12T19:34:05+00:00",
+      "rules_in": 305,
+      "rules_unique": 144,
+      "rules_emitted": 144,
+      "skipped": 11,
+      "coverage_pct": 96.39,
+      "capabilities": {
+        "network": 33,
+        "cosmetic": 108,
+        "procedural": 11,
+        "styles": 0,
+        "scriptlets": 0,
+        "redirects": 0
+      },
+      "files": [
+        {
+          "file": "Webkit-al-xk-Adblock-List-for-Albania.json",
+          "rules": 144,
+          "bytes": 26489
+        }
+      ],
+      "extended_file": "extended/Extended-al-xk-Adblock-List-for-Albania.json",
+      "extended_sha256": "7bca251daeef16501b652de668d3ffd2a5ab771dc8d0754cf7340cfe8b4adc38"
+    },
+    {
+      "id": "bulgarian",
+      "name": "🇧🇬bg: Bulgarian Adblock list",
+      "source": "bg-Bulgarian-Adblock-list.txt",
+      "source_sha256": "cd001c6f13207bd6292735efb385344ee682ba7965b40acc02a32bdbe08579a4",
+      "version": "",
+      "group": "Régions",
+      "homepage": "https://stanev.org/abp/",
+      "license": "",
+      "converted_at": "2026-12-12T19:34:05+00:00",
+      "rules_in": 1150,
+      "rules_unique": 893,
+      "rules_emitted": 893,
+      "skipped": 0,
+      "coverage_pct": 100.0,
+      "capabilities": {
+        "network": 687,
+        "cosmetic": 187,
+        "procedural": 0,
+        "styles": 0,
+        "scriptlets": 0,
+        "redirects": 0
+      },
+      "files": [
+        {
+          "file": "Webkit-bg-Bulgarian-Adblock-list.json",
+          "rules": 893,
+          "bytes": 129113
+        }
+      ],
+      "extended_file": null,
+      "extended_sha256": ""
+    },
+    {
+      "id": "adguard-chinese",
+      "name": "🇨🇳cn 🇹🇼tw: AdGuard Chinese (中文)",
+      "source": "cn-tw-AdGuard-Chinese.txt",
+      "source_sha256": "f4214821a1bdb1004a9f255937747f06289fa5981d446840cf7996d9815bce1f",
+      "version": "2.1.71.23",
+      "group": "Régions",
+      "homepage": "https://github.com/AdguardTeam/AdguardFilters#adguard-filters",
+      "license": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
+      "converted_at": "2026-12-12T19:34:06+00:00",
+      "rules_in": 20894,
+      "rules_unique": 16231,
+      "rules_emitted": 16231,
+      "skipped": 539,
+      "coverage_pct": 96.75,
+      "capabilities": {
+        "network": 11494,
+        "cosmetic": 3690,
+        "procedural": 496,
+        "styles": 0,
+        "scriptlets": 253,
+        "redirects": 49
+      },
+      "files": [
+        {
+          "file": "Webkit-cn-tw-AdGuard-Chinese.json",
+          "rules": 16231,
+          "bytes": 2189064
+        }
+      ],
+      "extended_file": "extended/Extended-cn-tw-AdGuard-Chinese.json",
+      "extended_sha256": "d0dca8e936630737292a767de1b1ebc3a8a59db42f840cc12444d497dc99b716"
+    },
+    {
+      "id": "easylist-czech-and-slovak",
+      "name": "🇨🇿cz 🇸🇰sk: EasyList Czech and Slovak",
+      "source": "cz-sk-EasyList-Czech-and-Slovak.txt",
+      "source_sha256": "519a5f1adf93506f470f4277ade457c85fa802dc96015412c90cbea42dfbe56f",
+      "version": "",
+      "group": "Régions",
+      "homepage": "https://github.com/tomasko126/easylistczechandslovak",
+      "license": "CC-BY-SA v4.0",
+      "converted_at": "2026-12-12T19:34:06+00:00",
+      "rules_in": 733,
+      "rules_unique": 468,
+      "rules_emitted": 468,
+      "skipped": 104,
+      "coverage_pct": 84.17,
+      "capabilities": {
+        "network": 219,
+        "cosmetic": 216,
+        "procedural": 62,
+        "styles": 0,
+        "scriptlets": 47,
+        "redirects": 7
+      },
+      "files": [
+        {
+          "file": "Webkit-cz-sk-EasyList-Czech-and-Slovak.json",
+          "rules": 468,
+          "bytes": 68949
+        }
+      ],
+      "extended_file": "extended/Extended-cz-sk-EasyList-Czech-and-Slovak.json",
+      "extended_sha256": "88c5de9a2a394b3a3067b187e4a7ebf6dfa7e1abddecfb5c7cd3e9221b7dd4a3"
+    },
+    {
+      "id": "easylist-germany",
+      "name": "🇩🇪de 🇨🇭ch 🇦🇹at: EasyList Germany",
+      "source": "de-ch-at-EasyList-Germany.txt",
+      "source_sha256": "fee36cf019a73eec19252217290057c32d45a0e4667407e2f0b812d4dfdd69c1",
+      "version": "202612111719",
+      "group": "Régions",
+      "homepage": "https://forums.lanik.us/viewforum.php?f=90",
+      "license": "",
+      "converted_at": "2026-12-12T19:34:06+00:00",
+      "rules_in": 6035,
+      "rules_unique": 5415,
+      "rules_emitted": 5415,
+      "skipped": 141,
+      "coverage_pct": 97.2,
+      "capabilities": {
+        "network": 2147,
+        "cosmetic": 3113,
+        "procedural": 172,
+        "styles": 6,
+        "scriptlets": 0,
+        "redirects": 0
+      },
+      "files": [
+        {
+          "file": "Webkit-de-ch-at-EasyList-Germany.json",
+          "rules": 5415,
+          "bytes": 871570
+        }
+      ],
+      "extended_file": "extended/Extended-de-ch-at-EasyList-Germany.json",
+      "extended_sha256": "df4774dc023c89047773d69c504a93cf3800f092bc67569e760c17e705ef709f"
+    },
+    {
+      "id": "ubo-est-0",
+      "name": "🇪🇪ee: Eesti saitidele kohandatud filter",
+      "source": "ee-Eesti-saitidele-kohandatud-filter.txt",
+      "source_sha256": "3c66cad9e9cec0f998f04b602bbbcb79c3ecf5370fe656af08d67267e6ae9657",
+      "version": "20251113",
+      "group": "Régions",
+      "homepage": "https://github.com/sander85/uBO-et",
+      "license": "CC0 1.0 Universal http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+      "converted_at": "2026-12-12T19:34:06+00:00",
+      "rules_in": 459,
+      "rules_unique": 336,
+      "rules_emitted": 336,
+      "skipped": 18,
+      "coverage_pct": 96.08,
+      "capabilities": {
+        "network": 240,
+        "cosmetic": 76,
+        "procedural": 9,
+        "styles": 6,
+        "scriptlets": 1,
+        "redirects": 0
+      },
+      "files": [
+        {
+          "file": "Webkit-ee-Eesti-saitidele-kohandatud-filter.json",
+          "rules": 336,
+          "bytes": 46910
+        }
+      ],
+      "extended_file": "extended/Extended-ee-Eesti-saitidele-kohandatud-filter.json",
+      "extended_sha256": "b5ce284c9456675eff8fdd8146d0074ea716cf768120d97ad07f09618df4f60e"
+    },
+    {
+      "id": "liste-ar",
+      "name": "🇪🇬eg 🇸🇦sa 🇲🇦ma 🇩🇿dz: Liste AR",
+      "source": "eg-sa-ma-dz-Liste-AR.txt",
+      "source_sha256": "5adf1f000e91900c8687b99181ef73ed407f7ab68ead0f4856c4acabad236abb",
+      "version": "202612121922",
+      "group": "Régions",
+      "homepage": "https://forums.lanik.us/viewforum.php?f=98",
+      "license": "",
+      "converted_at": "2026-12-12T19:34:06+00:00",
+      "rules_in": 1604,
+      "rules_unique": 1328,
+      "rules_emitted": 1328,
+      "skipped": 6,
+      "coverage_pct": 99.56,
+      "capabilities": {
+        "network": 1002,
+        "cosmetic": 296,
+        "procedural": 7,
+        "styles": 0,
+        "scriptlets": 0,
+        "redirects": 0
+      },
+      "files": [
+        {
+          "file": "Webkit-eg-sa-ma-dz-Liste-AR.json",
+          "rules": 1328,
+          "bytes": 186231
+        }
+      ],
+      "extended_file": "extended/Extended-eg-sa-ma-dz-Liste-AR.json",
+      "extended_sha256": "d1be67fb1676348fc523698a85f51a63feadcc8a83fe8b1e33c690730e1e4880"
+    },
+    {
+      "id": "adguard-spanish-portuguese",
+      "name": "🇪🇸es 🇦🇷ar 🇧🇷br 🇵🇹pt: AdGuard Spanish/Portuguese",
+      "source": "es-ar-br-pt-AdGuard-Spanish-Portuguese.txt",
+      "source_sha256": "1c5b8424340aa33a12ea304f11e8707b1727a2e42d553e9dea2f811e06f7d775",
+      "version": "2.0.36.69",
+      "group": "Régions",
+      "homepage": "https://github.com/AdguardTeam/AdguardFilters#adguard-filters",
+      "license": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
+      "converted_at": "2026-12-12T19:34:06+00:00",
+      "rules_in": 5737,
+      "rules_unique": 3719,
+      "rules_emitted": 3719,
+      "skipped": 838,
+      "coverage_pct": 83.58,
+      "capabilities": {
+        "network": 923,
+        "cosmetic": 2461,
+        "procedural": 397,
+        "styles": 0,
+        "scriptlets": 528,
+        "redirects": 71
+      },
+      "files": [
+        {
+          "file": "Webkit-es-ar-br-pt-AdGuard-Spanish-Portuguese.json",
+          "rules": 3719,
+          "bytes": 638268
+        }
+      ],
+      "extended_file": "extended/Extended-es-ar-br-pt-AdGuard-Spanish-Portuguese.json",
+      "extended_sha256": "762ccbd02569e2d1664a9ebf7e643476360fcb08f6a0337fe077a3d6e9553962"
+    },
+    {
+      "id": "easylist-spanish",
+      "name": "🇪🇸es 🇦🇷ar 🇲🇽mx 🇨🇴co: EasyList Spanish",
+      "source": "es-ar-mx-co-EasyList-Spanish.txt",
+      "source_sha256": "57fc9c187e09ebd46c8efc3e891cde6bb2fe61f8b7bad37da3ecc3b1c9b7b67c",
+      "version": "202612121922",
+      "group": "Régions",
+      "homepage": "https://forums.lanik.us/viewforum.php?f=103",
+      "license": "",
+      "converted_at": "2026-12-12T19:34:06+00:00",
+      "rules_in": 2657,
+      "rules_unique": 2659,
+      "rules_emitted": 2659,
+      "skipped": 30,
+      "coverage_pct": 99.1,
+      "capabilities": {
+        "network": 657,
+        "cosmetic": 1941,
+        "procedural": 42,
+        "styles": 0,
+        "scriptlets": 0,
+        "redirects": 0
+      },
+      "files": [
+        {
+          "file": "Webkit-es-ar-mx-co-EasyList-Spanish.json",
+          "rules": 2659,
+          "bytes": 437223
+        }
+      ],
+      "extended_file": "extended/Extended-es-ar-mx-co-EasyList-Spanish.json",
+      "extended_sha256": "70322fd77cdea987c08e7b2bc5790e803df00287fd6e1e8868e2d27b854f73fa"
+    },
+    {
+      "id": "ubo-fin-0",
+      "name": "🇫🇮fi: Adblock List for Finland",
+      "source": "fi-Adblock-List-for-Finland.txt",
+      "source_sha256": "0d2989284870452cc48ddaa746e2ef5726dd1883b1c07cd8d88f883342ec87fc",
+      "version": "",
+      "group": "Régions",
+      "homepage": "https://github.com/finnish-easylist-addition/finnish-easylist-addition",
+      "license": "https://unlicense.org/",
+      "converted_at": "2026-12-12T19:34:06+00:00",
+      "rules_in": 1210,
+      "rules_unique": 900,
+      "rules_emitted": 900,
+      "skipped": 139,
+      "coverage_pct": 87.85,
+      "capabilities": {
+        "network": 172,
+        "cosmetic": 698,
+        "procedural": 83,
+        "styles": 37,
+        "scriptlets": 18,
+        "redirects": 3
+      },
+      "files": [
+        {
+          "file": "Webkit-fi-Adblock-List-for-Finland.json",
+          "rules": 900,
+          "bytes": 174081
+        }
+      ],
+      "extended_file": "extended/Extended-fi-Adblock-List-for-Finland.json",
+      "extended_sha256": "2277e72f4c1bcb7378d27cdf5a410de810beafa93f0b0a477b654aa99f8d534e"
+    },
+    {
+      "id": "adguard-french",
+      "name": "🇫🇷fr 🇧🇪be 🇨🇦ca: AdGuard Français",
+      "source": "fr-be-ca-AdGuard-Francais.txt",
+      "source_sha256": "23fdb83ebefffc69ba9518141015ccada21a5a6e0b644bf8a150b80948df6834",
+      "version": "2.0.58.51",
+      "group": "Régions",
+      "homepage": "https://github.com/AdguardTeam/AdguardFilters#adguard-filters",
+      "license": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
+      "converted_at": "2026-12-12T19:34:06+00:00",
+      "rules_in": 16335,
+      "rules_unique": 13553,
+      "rules_emitted": 13553,
+      "skipped": 534,
+      "coverage_pct": 95.6,
+      "capabilities": {
+        "network": 10910,
+        "cosmetic": 2108,
+        "procedural": 331,
+        "styles": 0,
+        "scriptlets": 171,
+        "redirects": 55
+      },
+      "files": [
+        {
+          "file": "Webkit-fr-be-ca-AdGuard-Francais.json",
+          "rules": 13553,
+          "bytes": 1827496
+        }
+      ],
+      "extended_file": "extended/Extended-fr-be-ca-AdGuard-Francais.json",
+      "extended_sha256": "92faf0d6a014061000d0f4f7db33286bcc4f438b013621e171d93c4b60ba6bf2"
+    },
+    {
+      "id": "ubo-grc-0",
+      "name": "🇬🇷gr 🇨🇾cy: Greek AdBlock Filter",
+      "source": "gr-cy-Greek-AdBlock-Filter.txt",
+      "source_sha256": "5670ff7aa1b3202192142c39f4aee2763c58e191f96efb7aca1942dd15eb2064",
+      "version": "2026120300",
+      "group": "Régions",
+      "homepage": "https://github.com/kargig/greek-adblockplus-filter",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "converted_at": "2026-12-12T19:34:06+00:00",
+      "rules_in": 1291,
+      "rules_unique": 691,
+      "rules_emitted": 691,
+      "skipped": 23,
+      "coverage_pct": 97.68,
+      "capabilities": {
+        "network": 463,
+        "cosmetic": 211,
+        "procedural": 23,
+        "styles": 3,
+        "scriptlets": 4,
+        "redirects": 0
+      },
+      "files": [
+        {
+          "file": "Webkit-gr-cy-Greek-AdBlock-Filter.json",
+          "rules": 691,
+          "bytes": 114906
+        }
+      ],
+      "extended_file": "extended/Extended-gr-cy-Greek-AdBlock-Filter.json",
+      "extended_sha256": "016ede7a856519ff85646afecb46df30fb31715434c50a2423eb196688ecc264"
+    },
+    {
+      "id": "ubo-hrv-0",
+      "name": "🇭🇷hr 🇷🇸rs: Dandelion Sprout's Serbo-Croatian filters",
+      "source": "hr-rs-Dandelion-Sprout-s-Serbo-Croatian-filters.txt",
+      "source_sha256": "6d84ca95804f93d6d34ba54b1a28a8f85a07109965b103e2430adfe34b12941e",
+      "version": "",
+      "group": "Régions",
+      "homepage": "https://github.com/DandelionSprout/adfilt#readme",
+      "license": "",
+      "converted_at": "2026-12-12T19:34:06+00:00",
+      "rules_in": 438,
+      "rules_unique": 304,
+      "rules_emitted": 304,
+      "skipped": 13,
+      "coverage_pct": 96.8,
+      "capabilities": {
+        "network": 91,
+        "cosmetic": 207,
+        "procedural": 13,
+        "styles": 0,
+        "scriptlets": 1,
+        "redirects": 0
+      },
+      "files": [
+        {
+          "file": "Webkit-hr-rs-Dandelion-Sprout-s-Serbo-Croatian-filters.json",
+          "rules": 304,
+          "bytes": 49583
+        }
+      ],
+      "extended_file": "extended/Extended-hr-rs-Dandelion-Sprout-s-Serbo-Croatian-filters.json",
+      "extended_sha256": "38be0df2a4b6bcaaa5ba8f2166662c9878df5aefafb69e124cac21e944bece8e"
+    },
+    {
+      "id": "ubo-hun-0",
+      "name": "🇭🇺hu: hufilter",
+      "source": "hu-hufilter.txt",
+      "source_sha256": "41745dc34f29e9a515bd620d5028b4a64686dc44972b8c342f575d8727748f04",
+      "version": "202611251443",
+      "group": "Régions",
+      "homepage": "https://github.com/hufilter/hufilter",
+      "license": "",
+      "converted_at": "2026-12-12T19:34:06+00:00",
+      "rules_in": 2023,
+      "rules_unique": 946,
+      "rules_emitted": 946,
+      "skipped": 141,
+      "coverage_pct": 92.78,
+      "capabilities": {
+        "network": 376,
+        "cosmetic": 553,
+        "procedural": 91,
+        "styles": 0,
+        "scriptlets": 54,
+        "redirects": 2
+      },
+      "files": [
+        {
+          "file": "Webkit-hu-hufilter.json",
+          "rules": 946,
+          "bytes": 168407
+        }
+      ],
+      "extended_file": "extended/Extended-hu-hufilter.json",
+      "extended_sha256": "120f81c12b80479545b2ee4497422d884c06f19137bf0333016f7c8886b4cfad"
+    },
+    {
+      "id": "ubo-idn-0",
+      "name": "🇮🇩id 🇲🇾my: ABPindo",
+      "source": "id-my-ABPindo.txt",
+      "source_sha256": "18ac08f75fce66d02c0c3d40b0b6da2a123f2c888eb9ed7fb4da27a73007bd02",
+      "version": "202612111139",
+      "group": "Régions",
+      "homepage": "https://github.com/ABPindo/indonesianadblockrules",
+      "license": "https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE",
+      "converted_at": "2026-12-12T19:34:06+00:00",
+      "rules_in": 10493,
+      "rules_unique": 5598,
+      "rules_emitted": 5598,
+      "skipped": 110,
+      "coverage_pct": 98.85,
+      "capabilities": {
+        "network": 4379,
+        "cosmetic": 1199,
+        "procedural": 58,
+        "styles": 0,
+        "scriptlets": 51,
+        "redirects": 7
+      },
+      "files": [
+        {
+          "file": "Webkit-id-my-ABPindo.json",
+          "rules": 5598,
+          "bytes": 922221
+        }
+      ],
+      "extended_file": "extended/Extended-id-my-ABPindo.json",
+      "extended_sha256": "5d0746da5025c971e9f81a02c2e1bdfd89ece85c388a713062204b509a6b8b89"
+    },
+    {
+      "id": "easylist-hebrew",
+      "name": "🇮🇱il: EasyList Hebrew",
+      "source": "il-EasyList-Hebrew.txt",
+      "source_sha256": "9fc96568632f737b50fa467ab698dabde68e7b426ed9c195901c59f0abde1055",
+      "version": "",
+      "group": "Régions",
+      "homepage": "https://github.com/easylist/EasyListHebrew",
+      "license": "",
+      "converted_at": "2026-12-12T19:34:06+00:00",
+      "rules_in": 1496,
+      "rules_unique": 998,
+      "rules_emitted": 998,
+      "skipped": 75,
+      "coverage_pct": 92.98,
+      "capabilities": {
+        "network": 331,
+        "cosmetic": 485,
+        "procedural": 44,
+        "styles": 0,
+        "scriptlets": 41,
+        "redirects": 31
+      },
+      "files": [
+        {
+          "file": "Webkit-il-EasyList-Hebrew.json",
+          "rules": 998,
+          "bytes": 207490
+        }
+      ],
+      "extended_file": "extended/Extended-il-EasyList-Hebrew.json",
+      "extended_sha256": "7b030271376e9817486f249eca15136b42ff31f854c76c50dbc671e7d4abe470"
+    },
+    {
+      "id": "indianlist",
+      "name": "🇮🇳in 🇱🇰lk 🇳🇵np: IndianList",
+      "source": "in-lk-np-IndianList.txt",
+      "source_sha256": "c1ed58eeaff4a29c0d0de9c442b63ab54909bf88a5c782601b08a335631b3990",
+      "version": "202612121922",
+      "group": "Régions",
+      "homepage": "https://github.com/mediumkreation/IndianList",
+      "license": "",
+      "converted_at": "2026-12-12T19:34:07+00:00",
+      "rules_in": 10822,
+      "rules_unique": 15563,
+      "rules_emitted": 15563,
+      "skipped": 196,
+      "coverage_pct": 98.12,
+      "capabilities": {
+        "network": 5414,
+        "cosmetic": 10066,
+        "procedural": 201,
+        "styles": 0,
+        "scriptlets": 0,
+        "redirects": 0
+      },
+      "files": [
+        {
+          "file": "Webkit-in-lk-np-IndianList.json",
+          "rules": 15563,
+          "bytes": 2400902
+        }
+      ],
+      "extended_file": "extended/Extended-in-lk-np-IndianList.json",
+      "extended_sha256": "39c9dd34f5fc2cf9cde5da8a792b5cf70b6e3ed1b1b3b5a3b9bf143969e0d9c9"
+    },
+    {
+      "id": "ubo-irn-0",
+      "name": "🇮🇷ir: PersianBlocker",
+      "source": "ir-PersianBlocker.txt",
+      "source_sha256": "872ae08de707fe3926ef797800c06e611c612d6addba80567286481a6101b5ba",
+      "version": "",
+      "group": "Régions",
+      "homepage": "https://github.com/MasterKia/PersianBlocker",
+      "license": "https://codeberg.org/KhodeKiaa/PersianBlocker/src/branch/main/LICENSE",
+      "converted_at": "2026-12-12T19:34:07+00:00",
+      "rules_in": 2772,
+      "rules_unique": 1458,
+      "rules_emitted": 1458,
+      "skipped": 749,
+      "coverage_pct": 69.7,
+      "capabilities": {
+        "network": 909,
+        "cosmetic": 481,
+        "procedural": 574,
+        "styles": 0,
+        "scriptlets": 154,
+        "redirects": 5
+      },
+      "files": [
+        {
+          "file": "Webkit-ir-PersianBlocker.json",
+          "rules": 1458,
+          "bytes": 226205
+        }
+      ],
+      "extended_file": "extended/Extended-ir-PersianBlocker.json",
+      "extended_sha256": "60406aebf6750f581f372f8a4ad87a781d8e383706f27eb8f2bc5d086b568f74"
+    },
+    {
+      "id": "ubo-isl-0",
+      "name": "🇮🇸is: Icelandic ABP List",
+      "source": "is-Icelandic-ABP-List.txt",
+      "source_sha256": "28b1923afa62e4f3f89f7eee776a5075f251b5ed618abb656607294a50e40c6d",
+      "version": "",
+      "group": "Régions",
+      "homepage": "https://github.com/brave/adblock-lists/issues",
+      "license": "",
+      "converted_at": "2026-12-12T19:34:07+00:00",
+      "rules_in": 83,
+      "rules_unique": 52,
+      "rules_emitted": 52,
+      "skipped": 1,
+      "coverage_pct": 98.8,
+      "capabilities": {
+        "network": 12,
+        "cosmetic": 39,
+        "procedural": 1,
+        "styles": 0,
+        "scriptlets": 0,
+        "redirects": 0
+      },
+      "files": [
+        {
+          "file": "Webkit-is-Icelandic-ABP-List.json",
+          "rules": 52,
+          "bytes": 7829
+        }
+      ],
+      "extended_file": "extended/Extended-is-Icelandic-ABP-List.json",
+      "extended_sha256": "97083d66d9a2126f9def1aa32f7bd326d18fbbfbb8e0b7a360800dc1d337e6d2"
+    },
+    {
+      "id": "easylist-italy",
+      "name": "🇮🇹it: EasyList Italy",
+      "source": "it-EasyList-Italy.txt",
+      "source_sha256": "531a82141096a4f9dd582313eb4d126cafa2b657638f73d7e70e62b72d3af17a",
+      "version": "202612121922",
+      "group": "Régions",
+      "homepage": "https://forums.lanik.us/viewforum.php?f=96",
+      "license": "",
+      "converted_at": "2026-12-12T19:34:07+00:00",
+      "rules_in": 4212,
+      "rules_unique": 4895,
+      "rules_emitted": 4895,
+      "skipped": 26,
+      "coverage_pct": 99.53,
+      "capabilities": {
+        "network": 1083,
+        "cosmetic": 3722,
+        "procedural": 35,
+        "styles": 0,
+        "scriptlets": 0,
+        "redirects": 0
+      },
+      "files": [
+        {
+          "file": "Webkit-it-EasyList-Italy.json",
+          "rules": 4895,
+          "bytes": 747913
+        }
+      ],
+      "extended_file": "extended/Extended-it-EasyList-Italy.json",
+      "extended_sha256": "7a1dea75cb6c633f29edb04230aee9c9da6629548ee6e1daf49869a32985c169"
+    },
+    {
+      "id": "adguard-japanese",
+      "name": "🇯🇵jp: AdGuard Japanese",
+      "source": "jp-AdGuard-Japanese.txt",
+      "source_sha256": "dec4429f0015264b11212c9d6c8a3cd8cd61b73f10537ed421354e53b5d018b2",
+      "version": "2.0.79.23",
+      "group": "Régions",
+      "homepage": "https://github.com/AdguardTeam/AdguardFilters#adguard-filters",
+      "license": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
+      "converted_at": "2026-12-12T19:34:07+00:00",
+      "rules_in": 12391,
+      "rules_unique": 10086,
+      "rules_emitted": 10086,
+      "skipped": 1276,
+      "coverage_pct": 88.64,
+      "capabilities": {
+        "network": 1964,
+        "cosmetic": 7777,
+        "procedural": 1135,
+        "styles": 0,
+        "scriptlets": 215,
+        "redirects": 50
+      },
+      "files": [
+        {
+          "file": "Webkit-jp-AdGuard-Japanese.json",
+          "rules": 10086,
+          "bytes": 1778181
+        }
+      ],
+      "extended_file": "extended/Extended-jp-AdGuard-Japanese.json",
+      "extended_sha256": "5de6b8822a0a58d4bd12395ba7b9a809415b1aa4514a8673e2046c0c7b5fc6fd"
+    },
+    {
+      "id": "easylist-lithuania",
+      "name": "🇱🇹lt: EasyList Lithuania",
+      "source": "lt-EasyList-Lithuania.txt",
+      "source_sha256": "61586b858d0e86b2277cbf24ac006368e4c2576433706dcf8be4c49f730cc517",
+      "version": "4December2026v1",
+      "group": "Régions",
+      "homepage": "https://github.com/EasyList-Lithuania/easylist_lithuania",
+      "license": "",
+      "converted_at": "2026-12-12T19:34:07+00:00",
+      "rules_in": 1175,
+      "rules_unique": 905,
+      "rules_emitted": 905,
+      "skipped": 23,
+      "coverage_pct": 98.04,
+      "capabilities": {
+        "network": 495,
+        "cosmetic": 349,
+        "procedural": 12,
+        "styles": 0,
+        "scriptlets": 11,
+        "redirects": 2
+      },
+      "files": [
+        {
+          "file": "Webkit-lt-EasyList-Lithuania.json",
+          "rules": 905,
+          "bytes": 138562
+        }
+      ],
+      "extended_file": "extended/Extended-lt-EasyList-Lithuania.json",
+      "extended_sha256": "76eeebed63347a89a737ed6c83e74a5bd8d4a7cb3aae7c5d8a561453d1033dea"
+    },
+    {
+      "id": "latvian",
+      "name": "🇱🇻lv: Latvian List",
+      "source": "lv-Latvian-List.txt",
+      "source_sha256": "79f3f354ca993c425221888d8351f621818ebc2ea299a64aa881bc73de376d84",
+      "version": "202612071134",
+      "group": "Régions",
+      "homepage": "https://github.com/Latvian-List/adblock-latvian",
+      "license": "",
+      "converted_at": "2026-12-12T19:34:07+00:00",
+      "rules_in": 439,
+      "rules_unique": 287,
+      "rules_emitted": 287,
+      "skipped": 10,
+      "coverage_pct": 94.99,
+      "capabilities": {
+        "network": 181,
+        "cosmetic": 88,
+        "procedural": 16,
+        "styles": 0,
+        "scriptlets": 5,
+        "redirects": 0
+      },
+      "files": [
+        {
+          "file": "Webkit-lv-Latvian-List.json",
+          "rules": 287,
+          "bytes": 42733
+        }
+      ],
+      "extended_file": "extended/Extended-lv-Latvian-List.json",
+      "extended_sha256": "6d766666d2e14444d0829b75897f51e1383d06cdad61f60b108ab589cb4dcf51"
+    },
+    {
+      "id": "ubo-mkd-0",
+      "name": "🇲🇰mk: Macedonian adBlock Filters",
+      "source": "mk-Macedonian-adBlock-Filters.txt",
+      "source_sha256": "d7f5494eac153359c9796f6ac2a79710e589723748b91b97759afda7c200277a",
+      "version": "",
+      "group": "Régions",
+      "homepage": "https://github.com/DeepSpaceHarbor/Macedonian-adBlock-Filters",
+      "license": "",
+      "converted_at": "2026-12-12T19:34:07+00:00",
+      "rules_in": 817,
+      "rules_unique": 461,
+      "rules_emitted": 461,
+      "skipped": 2,
+      "coverage_pct": 99.63,
+      "capabilities": {
+        "network": 302,
+        "cosmetic": 158,
+        "procedural": 1,
+        "styles": 2,
+        "scriptlets": 0,
+        "redirects": 0
+      },
+      "files": [
+        {
+          "file": "Webkit-mk-Macedonian-adBlock-Filters.json",
+          "rules": 461,
+          "bytes": 105399
+        }
+      ],
+      "extended_file": "extended/Extended-mk-Macedonian-adBlock-Filters.json",
+      "extended_sha256": "107697aeb1453036aeaf20b16a2234f2382d5e518550416cf621ccf6ca3a4e61"
+    },
+    {
+      "id": "adguard-dutch",
+      "name": "🇳🇱nl 🇧🇪be: AdGuard Dutch",
+      "source": "nl-be-AdGuard-Dutch.txt",
+      "source_sha256": "f9dd35d05c3a3e809c186271a321b240e47c0e7bfeb99532a5a637edc174ae44",
+      "version": "2.0.9.53",
+      "group": "Régions",
+      "homepage": "https://github.com/AdguardTeam/AdguardFilters#adguard-filters",
+      "license": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
+      "converted_at": "2026-12-12T19:34:07+00:00",
+      "rules_in": 1970,
+      "rules_unique": 1843,
+      "rules_emitted": 1843,
+      "skipped": 87,
+      "coverage_pct": 92.79,
+      "capabilities": {
+        "network": 522,
+        "cosmetic": 1263,
+        "procedural": 90,
+        "styles": 0,
+        "scriptlets": 28,
+        "redirects": 7
+      },
+      "files": [
+        {
+          "file": "Webkit-nl-be-AdGuard-Dutch.json",
+          "rules": 1843,
+          "bytes": 288713
+        }
+      ],
+      "extended_file": "extended/Extended-nl-be-AdGuard-Dutch.json",
+      "extended_sha256": "e2383a2aed53fbcd3cbbbac329e01ab3a255b717a66ff4f2e5ec09c9a72c24bc"
+    },
+    {
+      "id": "ubo-nor-0",
+      "name": "🇳🇴no 🇩🇰dk 🇮🇸is: Dandelion Sprouts nordiske filtre",
+      "source": "no-dk-is-Dandelion-Sprouts-nordiske-filtre.txt",
+      "source_sha256": "4e23a0ae17ab81f0d3dddcd4a590607376e1056b6b85609b21f52136c6ba2766",
+      "version": "",
+      "group": "Régions",
+      "homepage": "https://github.com/DandelionSprout/adfilt",
+      "license": "",
+      "converted_at": "2026-12-12T19:34:07+00:00",
+      "rules_in": 3029,
+      "rules_unique": 1931,
+      "rules_emitted": 1931,
+      "skipped": 214,
+      "coverage_pct": 92.21,
+      "capabilities": {
+        "network": 949,
+        "cosmetic": 915,
+        "procedural": 157,
+        "styles": 0,
+        "scriptlets": 34,
+        "redirects": 10
+      },
+      "files": [
+        {
+          "file": "Webkit-no-dk-is-Dandelion-Sprouts-nordiske-filtre.json",
+          "rules": 1931,
+          "bytes": 337654
+        }
+      ],
+      "extended_file": "extended/Extended-no-dk-is-Dandelion-Sprouts-nordiske-filtre.json",
+      "extended_sha256": "1a7826b496fe6c50a8225d41f08d58de8756cd6bb8ee8b261a77057c98d768ef"
+    },
+    {
+      "id": "ubo-pol-3",
+      "name": "🇵🇱pl: CERT.PL's Warning List",
+      "source": "pl-CERT-PL-s-Warning-List.txt",
+      "source_sha256": "9709614c0e6e72a9668e34390d5deb060f266e0b68549f7f53d1d5fd53f8e4d5",
+      "version": "202612121930",
+      "group": "Régions",
+      "homepage": "https://cert.pl/lista-ostrzezen/",
+      "license": "",
+      "converted_at": "2026-12-12T19:34:08+00:00",
+      "rules_in": 27959,
+      "rules_unique": 27960,
+      "rules_emitted": 27960,
+      "skipped": 0,
+      "coverage_pct": 100.0,
+      "capabilities": {
+        "network": 27959,
+        "cosmetic": 0,
+        "procedural": 0,
+        "styles": 0,
+        "scriptlets": 0,
+        "redirects": 0
+      },
+      "files": [
+        {
+          "file": "Webkit-pl-CERT-PL-s-Warning-List.json",
+          "rules": 27960,
+          "bytes": 2213487
+        }
+      ],
+      "extended_file": null,
+      "extended_sha256": ""
+    },
+    {
+      "id": "ubo-pol-0",
+      "name": "🇵🇱pl: Oficjalne Polskie Filtry do uBlocka Origin",
+      "source": "pl-Oficjalne-Polskie-Filtry-do-uBlocka-Origin.txt",
+      "source_sha256": "ade79aa722a31c1f94fd0c1a1dc27b667ccf9a5529e19a13e1eab7d128ca83ad",
+      "version": "2026120502",
+      "group": "Régions",
+      "homepage": "https://github.com/MajkiIT/polish-ads-filter",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "converted_at": "2026-12-12T19:34:08+00:00",
+      "rules_in": 6144,
+      "rules_unique": 5781,
+      "rules_emitted": 5781,
+      "skipped": 371,
+      "coverage_pct": 93.8,
+      "capabilities": {
+        "network": 1031,
+        "cosmetic": 4590,
+        "procedural": 345,
+        "styles": 20,
+        "scriptlets": 7,
+        "redirects": 3
+      },
+      "files": [
+        {
+          "file": "Webkit-pl-Oficjalne-Polskie-Filtry-do-uBlocka-Origin.json",
+          "rules": 5781,
+          "bytes": 1048833
+        }
+      ],
+      "extended_file": "extended/Extended-pl-Oficjalne-Polskie-Filtry-do-uBlocka-Origin.json",
+      "extended_sha256": "c230b7b611e525b1ba27cf21b4d9083c05d8b55bd7d8bec7d0adac409ae431dc"
+    },
+    {
+      "id": "ubo-rou-1",
+      "name": "🇷🇴ro 🇲🇩md: Romanian Ad (ROad) Block List Light",
+      "source": "ro-md-Romanian-Ad-ROad-Block-List-Light.txt",
+      "source_sha256": "49d5099f28ed709581aeb1bd0104f90a539569fd0250aa0fa69958a053fc7a4c",
+      "version": "",
+      "group": "Régions",
+      "homepage": "https://github.com/tcptomato/ROad-Block",
+      "license": "",
+      "converted_at": "2026-12-12T19:34:08+00:00",
+      "rules_in": 1994,
+      "rules_unique": 1156,
+      "rules_emitted": 1156,
+      "skipped": 139,
+      "coverage_pct": 92.88,
+      "capabilities": {
+        "network": 514,
+        "cosmetic": 574,
+        "procedural": 100,
+        "styles": 0,
+        "scriptlets": 38,
+        "redirects": 9
+      },
+      "files": [
+        {
+          "file": "Webkit-ro-md-Romanian-Ad-ROad-Block-List-Light.json",
+          "rules": 1156,
+          "bytes": 201523
+        }
+      ],
+      "extended_file": "extended/Extended-ro-md-Romanian-Ad-ROad-Block-List-Light.json",
+      "extended_sha256": "b0dd2518e5f802553d29abdc765622e628c0e5c9bd4916e2f203b73dd4f750a4"
+    },
+    {
+      "id": "ubo-rus-1",
+      "name": "🇷🇺ru 🇺🇦ua 🇺🇿uz 🇰🇿kz: RU AdList: Counters",
+      "source": "ru-ua-uz-kz-RU-AdList-Counters.txt",
+      "source_sha256": "3e8c63c5ab3632a249791b362ab07d16227dfc05db7330fa0668b6256024bf6f",
+      "version": "",
+      "group": "Régions",
+      "homepage": "https://forums.lanik.us/viewforum.php?f=102",
+      "license": "",
+      "converted_at": "2026-12-12T19:34:08+00:00",
+      "rules_in": 1839,
+      "rules_unique": 1227,
+      "rules_emitted": 1227,
+      "skipped": 603,
+      "coverage_pct": 67.05,
+      "capabilities": {
+        "network": 1100,
+        "cosmetic": 58,
+        "procedural": 174,
+        "styles": 0,
+        "scriptlets": 35,
+        "redirects": 4
+      },
+      "files": [
+        {
+          "file": "Webkit-ru-ua-uz-kz-RU-AdList-Counters.json",
+          "rules": 1227,
+          "bytes": 164611
+        }
+      ],
+      "extended_file": "extended/Extended-ru-ua-uz-kz-RU-AdList-Counters.json",
+      "extended_sha256": "345eadf00bf170a4dde298dfc72e811e303f7cd1b215f004c0941e77cb6b1fd3"
+    },
+    {
+      "id": "ru-adlist-for-ubo",
+      "name": "🇷🇺ru 🇺🇦ua 🇺🇿uz 🇰🇿kz: RU AdList",
+      "source": "ru-ua-uz-kz-RU-AdList.txt",
+      "source_sha256": "2401242b76198711dac84f02450a9cd9516d8d5b402ea50aa1778a5bfa559866",
+      "version": "",
+      "group": "Régions",
+      "homepage": "https://forums.lanik.us/viewforum.php?f=102",
+      "license": "",
+      "converted_at": "2026-12-12T19:34:09+00:00",
+      "rules_in": 32407,
+      "rules_unique": 28346,
+      "rules_emitted": 28346,
+      "skipped": 2814,
+      "coverage_pct": 90.76,
+      "capabilities": {
+        "network": 17367,
+        "cosmetic": 9987,
+        "procedural": 2322,
+        "styles": 0,
+        "scriptlets": 568,
+        "redirects": 21
+      },
+      "files": [
+        {
+          "file": "Webkit-ru-ua-uz-kz-RU-AdList.json",
+          "rules": 28346,
+          "bytes": 4172289
+        }
+      ],
+      "extended_file": "extended/Extended-ru-ua-uz-kz-RU-AdList.json",
+      "extended_sha256": "fcaf0472fc9f91df59c5d2dad64564fd3334b3047c581bbb9dcbec7c39f94b24"
+    },
+    {
+      "id": "ubo-swe-1",
+      "name": "🇸🇪se: Frellwit's Swedish Filter",
+      "source": "se-Frellwit-s-Swedish-Filter.txt",
+      "source_sha256": "4b4d92f101381b55bf2ba695a6b430d1ee4f6d7501cf15c4e31b8d5b75434063",
+      "version": "",
+      "group": "Régions",
+      "homepage": "https://github.com/lassekongo83/Frellwits-filter-lists",
+      "license": "GPL3 - https://github.com/lassekongo83/Frellwits-filter-lists/blob/master/LICENSE",
+      "converted_at": "2026-12-12T19:34:08+00:00",
+      "rules_in": 3798,
+      "rules_unique": 3806,
+      "rules_emitted": 3806,
+      "skipped": 455,
+      "coverage_pct": 87.84,
+      "capabilities": {
+        "network": 1754,
+        "cosmetic": 2027,
+        "procedural": 347,
+        "styles": 0,
+        "scriptlets": 91,
+        "redirects": 14
+      },
+      "files": [
+        {
+          "file": "Webkit-se-Frellwit-s-Swedish-Filter.json",
+          "rules": 3806,
+          "bytes": 654780
+        }
+      ],
+      "extended_file": "extended/Extended-se-Frellwit-s-Swedish-Filter.json",
+      "extended_sha256": "8011ea755bf6f828d97a456825e31bde577a9e73559084d2d16b4833e8d91371"
+    },
+    {
+      "id": "ubo-svn-0",
+      "name": "🇸🇮si: Slovenian List",
+      "source": "si-Slovenian-List.txt",
+      "source_sha256": "371924043ec588e9aff7a66c68e30a7088897208bc390295afb2c61a45e8de95",
+      "version": "141",
+      "group": "Régions",
+      "homepage": "https://github.com/betterwebleon/slovenian-list",
+      "license": "",
+      "converted_at": "2026-12-12T19:34:08+00:00",
+      "rules_in": 506,
+      "rules_unique": 323,
+      "rules_emitted": 323,
+      "skipped": 3,
+      "coverage_pct": 99.41,
+      "capabilities": {
+        "network": 114,
+        "cosmetic": 193,
+        "procedural": 2,
+        "styles": 0,
+        "scriptlets": 0,
+        "redirects": 0
+      },
+      "files": [
+        {
+          "file": "Webkit-si-Slovenian-List.json",
+          "rules": 323,
+          "bytes": 51033
+        }
+      ],
+      "extended_file": "extended/Extended-si-Slovenian-List.json",
+      "extended_sha256": "647a99e992168b22b32dfc45f9275605796eaf92fb43a740f1030127c99226fb"
+    },
+    {
+      "id": "ubo-tha-0",
+      "name": "🇹🇭th: EasyList Thailand",
+      "source": "th-EasyList-Thailand.txt",
+      "source_sha256": "8a093b5258300140f720a37b10e1a913d549523d74d9df6f49170fd209f6e50a",
+      "version": "202610192306",
+      "group": "Régions",
+      "homepage": "https://github.com/easylist-thailand/easylist-thailand",
+      "license": "https://github.com/easylist-thailand/easylist-thailand/blob/master/LICENSE",
+      "converted_at": "2026-12-12T19:34:08+00:00",
+      "rules_in": 1388,
+      "rules_unique": 994,
+      "rules_emitted": 994,
+      "skipped": 4,
+      "coverage_pct": 99.5,
+      "capabilities": {
+        "network": 776,
+        "cosmetic": 216,
+        "procedural": 3,
+        "styles": 0,
+        "scriptlets": 2,
+        "redirects": 2
+      },
+      "files": [
+        {
+          "file": "Webkit-th-EasyList-Thailand.json",
+          "rules": 994,
+          "bytes": 129503
+        }
+      ],
+      "extended_file": "extended/Extended-th-EasyList-Thailand.json",
+      "extended_sha256": "26331fe5ce0cd10743293cba35edf1b3719435ff8a5e855b7aca35ad9c271267"
+    },
+    {
+      "id": "adguard-turkish",
+      "name": "🇹🇷tr: AdGuard Turkish",
+      "source": "tr-AdGuard-Turkish.txt",
+      "source_sha256": "435f0e8b3cca18a6652d393b1d07003888e48554890d597bf634e996a43f739f",
+      "version": "2.0.70.68",
+      "group": "Régions",
+      "homepage": "https://github.com/AdguardTeam/AdguardFilters#adguard-filters",
+      "license": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
+      "converted_at": "2026-12-12T19:34:08+00:00",
+      "rules_in": 6868,
+      "rules_unique": 6260,
+      "rules_emitted": 6260,
+      "skipped": 855,
+      "coverage_pct": 87.35,
+      "capabilities": {
+        "network": 1617,
+        "cosmetic": 4520,
+        "procedural": 557,
+        "styles": 0,
+        "scriptlets": 359,
+        "redirects": 37
+      },
+      "files": [
+        {
+          "file": "Webkit-tr-AdGuard-Turkish.json",
+          "rules": 6260,
+          "bytes": 1145477
+        }
+      ],
+      "extended_file": "extended/Extended-tr-AdGuard-Turkish.json",
+      "extended_sha256": "d6b0d0727cb9c3216787ae2dc8b4c2402430875c9d6d46d33459d46157efd550"
+    },
+    {
+      "id": "ublock-origin",
+      "name": "uBlock filters – Ads",
+      "source": "uBlock-filters-Ads.txt",
+      "source_sha256": "0356a49ca6c871412c67cee651f8be1cd9ca3fbff7b37cd786f2fb7fe0c9e3d1",
+      "version": "",
+      "group": "uBlock Origin",
+      "homepage": "https://github.com/uBlockOrigin/uAssets",
+      "license": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
+      "converted_at": "2026-12-12T19:34:10+00:00",
+      "rules_in": 23445,
+      "rules_unique": 11475,
+      "rules_emitted": 11475,
+      "skipped": 11544,
+      "coverage_pct": 55.85,
+      "capabilities": {
+        "network": 5411,
+        "cosmetic": 4268,
+        "procedural": 1511,
+        "styles": 0,
+        "scriptlets": 9510,
+        "redirects": 997
+      },
+      "files": [
+        {
+          "file": "Webkit-uBlock-filters-Ads.json",
+          "rules": 11475,
+          "bytes": 2274187
+        }
+      ],
+      "extended_file": "extended/Extended-uBlock-filters-Ads.json",
+      "extended_sha256": "45bbf4e6c7929bd8a608d26cbad7a05934ff2ef4f620c0f702ce6730a183ad20"
+    },
+    {
+      "id": "ublock-origin-annoyances",
+      "name": "uBlock filters – Annoyances",
+      "source": "uBlock-filters-Annoyances.txt",
+      "source_sha256": "99272301d58d7f312ac0a219eb5da4395c14de887767f872f9d07e0713906717",
+      "version": "",
+      "group": "Nuisances",
+      "homepage": "https://github.com/uBlockOrigin/uAssets",
+      "license": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
+      "converted_at": "2026-12-12T19:34:09+00:00",
+      "rules_in": 3435,
+      "rules_unique": 706,
+      "rules_emitted": 706,
+      "skipped": 2690,
+      "coverage_pct": 20.99,
+      "capabilities": {
+        "network": 154,
+        "cosmetic": 453,
+        "procedural": 639,
+        "styles": 0,
+        "scriptlets": 2029,
+        "redirects": 47
+      },
+      "files": [
+        {
+          "file": "Webkit-uBlock-filters-Annoyances.json",
+          "rules": 706,
+          "bytes": 117653
+        }
+      ],
+      "extended_file": "extended/Extended-uBlock-filters-Annoyances.json",
+      "extended_sha256": "46d7f7df427254d67d0331939ed20ad969f87cbb3e75fa9c580ca29b9c0a22e9"
+    },
+    {
+      "id": "ublock-origin-badware-risks",
+      "name": "uBlock filters – Badware risks",
+      "source": "uBlock-filters-Badware-risks.txt",
+      "source_sha256": "bbfeb7b2b2da6800554ccd5b03644ee2a8c8da62c141de381820f2b653370613",
+      "version": "",
+      "group": "uBlock Origin",
+      "homepage": "https://github.com/uBlockOrigin/uAssets",
+      "license": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
+      "converted_at": "2026-12-12T19:34:09+00:00",
+      "rules_in": 4741,
+      "rules_unique": 4525,
+      "rules_emitted": 4525,
+      "skipped": 341,
+      "coverage_pct": 92.89,
+      "capabilities": {
+        "network": 4299,
+        "cosmetic": 224,
+        "procedural": 15,
+        "styles": 0,
+        "scriptlets": 23,
+        "redirects": 1
+      },
+      "files": [
+        {
+          "file": "Webkit-uBlock-filters-Badware-risks.json",
+          "rules": 4525,
+          "bytes": 616759
+        }
+      ],
+      "extended_file": "extended/Extended-uBlock-filters-Badware-risks.json",
+      "extended_sha256": "fcc744da18c283b8019db97c72fb0a8e59077207f8d9ceddee27fe499ef6dcdb"
+    },
+    {
+      "id": "ublock-origin-cookie-notices",
+      "name": "uBlock filters – Cookie Notices",
+      "source": "uBlock-filters-Cookie-Notices.txt",
+      "source_sha256": "05d8c4d8189242e813a969e0e121d4bb476238d7da5e27302d6612c857b4e08e",
+      "version": "",
+      "group": "Nuisances",
+      "homepage": "https://github.com/uBlockOrigin/uAssets",
+      "license": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
+      "converted_at": "2026-12-12T19:34:09+00:00",
+      "rules_in": 2387,
+      "rules_unique": 264,
+      "rules_emitted": 264,
+      "skipped": 2218,
+      "coverage_pct": 6.54,
+      "capabilities": {
+        "network": 25,
+        "cosmetic": 203,
+        "procedural": 63,
+        "styles": 0,
+        "scriptlets": 2166,
+        "redirects": 0
+      },
+      "files": [
+        {
+          "file": "Webkit-uBlock-filters-Cookie-Notices.json",
+          "rules": 264,
+          "bytes": 47175
+        }
+      ],
+      "extended_file": "extended/Extended-uBlock-filters-Cookie-Notices.json",
+      "extended_sha256": "bcbb88fac1eed3f657e63092b9d8022ad669a1031dc01d7c54bb121c1b02cf7c"
+    },
+    {
+      "id": "ubo-ublock-experimental",
+      "name": "uBlock filters – Experimental",
+      "source": "uBlock-filters-Experimental.txt",
+      "source_sha256": "14565552134449da59fbe588e3f97af3a734060817cd0b91349c1d573af39d8c",
+      "version": "",
+      "group": "uBlock Origin",
+      "homepage": "https://github.com/uBlockOrigin/uAssets",
+      "license": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
+      "converted_at": "2026-12-12T19:34:09+00:00",
+      "rules_in": 9,
+      "rules_unique": 1,
+      "rules_emitted": 1,
+      "skipped": 6,
+      "coverage_pct": 11.11,
+      "capabilities": {
+        "network": 0,
+        "cosmetic": 1,
+        "procedural": 0,
+        "styles": 0,
+        "scriptlets": 8,
+        "redirects": 0
+      },
+      "files": [
+        {
+          "file": "Webkit-uBlock-filters-Experimental.json",
+          "rules": 1,
+          "bytes": 277
+        }
+      ],
+      "extended_file": "extended/Extended-uBlock-filters-Experimental.json",
+      "extended_sha256": "397effd060cb5b350df54f5248ecc82a607f5e02ae114f811dc1c1343b585e40"
+    },
+    {
+      "id": "ublock-origin-privacy",
+      "name": "uBlock filters – Privacy",
+      "source": "uBlock-filters-Privacy.txt",
+      "source_sha256": "2e08f3f0f2a91fc0fed520981778e08c36a03adcaf59077bc367ab4bd308dc2b",
+      "version": "",
+      "group": "uBlock Origin",
+      "homepage": "https://github.com/uBlockOrigin/uAssets",
+      "license": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
+      "converted_at": "2026-12-12T19:34:09+00:00",
+      "rules_in": 1851,
+      "rules_unique": 1012,
+      "rules_emitted": 1012,
+      "skipped": 842,
+      "coverage_pct": 54.73,
+      "capabilities": {
+        "network": 997,
+        "cosmetic": 12,
+        "procedural": 8,
+        "styles": 0,
+        "scriptlets": 340,
+        "redirects": 37
+      },
+      "files": [
+        {
+          "file": "Webkit-uBlock-filters-Privacy.json",
+          "rules": 1012,
+          "bytes": 127070
+        }
+      ],
+      "extended_file": "extended/Extended-uBlock-filters-Privacy.json",
+      "extended_sha256": "ac892ed92542f923e06a52ed1ce3257a0ef0fc33f9bc35e66e0c081351b21595"
+    },
+    {
+      "id": "ublock-origin-quick-fixes",
+      "name": "uBlock filters – Quick fixes",
+      "source": "uBlock-filters-Quick-fixes.txt",
+      "source_sha256": "e3b45f0019a1ad97c9dac948d1f2b375e5b55af734979f21266f70a08f136cb6",
+      "version": "",
+      "group": "uBlock Origin",
+      "homepage": "https://github.com/uBlockOrigin/uAssets",
+      "license": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
+      "converted_at": "2026-12-12T19:34:09+00:00",
+      "rules_in": 322,
+      "rules_unique": 104,
+      "rules_emitted": 104,
+      "skipped": 217,
+      "coverage_pct": 40.99,
+      "capabilities": {
+        "network": 69,
+        "cosmetic": 19,
+        "procedural": 36,
+        "styles": 0,
+        "scriptlets": 165,
+        "redirects": 15
+      },
+      "files": [
+        {
+          "file": "Webkit-uBlock-filters-Quick-fixes.json",
+          "rules": 104,
+          "bytes": 26487
+        }
+      ],
+      "extended_file": "extended/Extended-uBlock-filters-Quick-fixes.json",
+      "extended_sha256": "e4001e1bc633d71a9318a6ea06d3b2990cbe69dcc8f28b7ac944fd48917fcf14"
+    },
+    {
+      "id": "ublock-origin-unbreak",
+      "name": "uBlock filters – Unbreak",
+      "source": "uBlock-filters-Unbreak.txt",
+      "source_sha256": "3daed65bd4323955c00be9e8bc394861edf267e0c12e6731a063a388b25fd871",
+      "version": "",
+      "group": "uBlock Origin",
+      "homepage": "https://github.com/uBlockOrigin/uAssets",
+      "license": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
+      "converted_at": "2026-12-12T19:34:09+00:00",
+      "rules_in": 2552,
+      "rules_unique": 1638,
+      "rules_emitted": 1638,
+      "skipped": 753,
+      "coverage_pct": 65.13,
+      "capabilities": {
+        "network": 388,
+        "cosmetic": 61,
+        "procedural": 218,
+        "styles": 0,
+        "scriptlets": 308,
+        "redirects": 340
+      },
+      "files": [
+        {
+          "file": "Webkit-uBlock-filters-Unbreak.json",
+          "rules": 1638,
+          "bytes": 316653
+        }
+      ],
+      "extended_file": "extended/Extended-uBlock-filters-Unbreak.json",
+      "extended_sha256": "f3bf093921ba27371eb9f9aa39c482112077df37595b6f07c8e8e2ec65309aa9"
+    },
+    {
+      "id": "adguard-ukrainian",
+      "name": "🇺🇦ua: AdGuard Ukrainian",
+      "source": "ua-AdGuard-Ukrainian.txt",
+      "source_sha256": "fe1209492f59d5ec34649d49f80f56e31319522fbaf2dc02c0a6eace59922a24",
+      "version": "2.0.9.71",
+      "group": "Régions",
+      "homepage": "https://github.com/AdguardTeam/AdguardFilters#adguard-filters",
+      "license": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
+      "converted_at": "2026-12-12T19:34:09+00:00",
+      "rules_in": 5311,
+      "rules_unique": 4669,
+      "rules_emitted": 4669,
+      "skipped": 163,
+      "coverage_pct": 97.21,
+      "capabilities": {
+        "network": 3091,
+        "cosmetic": 1508,
+        "procedural": 129,
+        "styles": 0,
+        "scriptlets": 36,
+        "redirects": 18
+      },
+      "files": [
+        {
+          "file": "Webkit-ua-AdGuard-Ukrainian.json",
+          "rules": 4669,
+          "bytes": 683055
+        }
+      ],
+      "extended_file": "extended/Extended-ua-AdGuard-Ukrainian.json",
+      "extended_sha256": "3003475b9424a7bb1b8fced5cce4f81c8bfce173bf11fdca1e4f37846e824dc4"
+    },
+    {
+      "id": "ubo-vie-1",
+      "name": "🇻🇳vn: ABPVN List",
+      "source": "vn-ABPVN-List.txt",
+      "source_sha256": "cdc386f030782fa22eec82ada34bb8e80fa8463ef3bb3a1b0f2c8c8c1614a896",
+      "version": "20261212164053235",
+      "group": "Régions",
+      "homepage": "https://abpvn.com/",
+      "license": "GPLv3 (https://github.com/abpvn/abpvn/blob/master/LICENSE)",
+      "converted_at": "2026-12-12T19:34:10+00:00",
+      "rules_in": 1192,
+      "rules_unique": 881,
+      "rules_emitted": 881,
+      "skipped": 110,
+      "coverage_pct": 89.18,
+      "capabilities": {
+        "network": 339,
+        "cosmetic": 485,
+        "procedural": 28,
+        "styles": 1,
+        "scriptlets": 88,
+        "redirects": 1
+      },
+      "files": [
+        {
+          "file": "Webkit-vn-ABPVN-List.json",
+          "rules": 881,
+          "bytes": 138783
+        }
+      ],
+      "extended_file": "extended/Extended-vn-ABPVN-List.json",
+      "extended_sha256": "b5ec5c877cf640728627e9376ccb5f4b6a8a1a7a0c063f45747d48ffcc304653"
+    }
+  ],
+  "unpublished": [
+    {
+      "id": "ubo-adguard-spyware-url",
+      "name": "AdGuard/uBO – URL Tracking Protection",
+      "source": "AdGuard-uBO-URL-Tracking-Protection.txt",
+      "rules_in": 2749,
+      "rules_unique": 3,
+      "reason": "rendement nul ou negligeable (3 regles pour 2749 entrees)"
+    },
+    {
+      "id": "ubo-kor-1",
+      "name": "🇰🇷kr: 한국어 (Korean)",
+      "source": "kr-Korean.txt",
+      "rules_in": 0,
+      "rules_unique": 0,
+      "reason": "rendement nul ou negligeable (0 regles pour 0 entrees)"
+    }
+  ]
+}

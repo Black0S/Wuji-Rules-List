@@ -1,0 +1,66 @@
+{
+  "id": "ubo-hun-0",
+  "source_file": "hu-hufilter.txt",
+  "source_name": "🇭🇺hu: hufilter",
+  "source_sha256": "41745dc34f29e9a515bd620d5028b4a64686dc44972b8c342f575d8727748f04",
+  "source_group": "Régions",
+  "source_homepage": "https://github.com/hufilter/hufilter",
+  "source_license": "",
+  "source_title": "Hufilter for uBO",
+  "source_version": "202611251443",
+  "source_url": "https://cdn.jsdelivr.net/gh/hufilter/hufilter@gh-pages/hufilter-ublock.txt",
+  "format": "adblock",
+  "converted_at": "2026-12-12T19:34:06+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 2260,
+  "rules_in": 2023,
+  "rules_out": 946,
+  "coverage_pct": 92.78,
+  "breakdown": {
+    "block": 367,
+    "block_document": 9,
+    "block_cookies": 0,
+    "css_display_none": 553,
+    "css_selectors": 1485,
+    "ignore_previous_rules": 16,
+    "generichide": 0,
+    "specifichide_domains": 0,
+    "urlblock": 0
+  },
+  "skipped_total": 141,
+  "skipped_reasons": {
+    "scriptlet ou filtrage HTML": 69,
+    "pseudo-classe CSS etendue": 44,
+    "selecteur CSS etendu (#?#)": 27,
+    "inclusions et exclusions de domaine": 1
+  },
+  "notes": {
+    "$redirect traduit en blocage (substitut rejoue par Wuji)": 2,
+    "vers l'annexe: inclusions et exclusions de domaine": 1,
+    "doublon fusionne": 1
+  },
+  "outputs": [
+    {
+      "file": "Webkit-hu-hufilter.json",
+      "rules": 946,
+      "bytes": 168407
+    }
+  ],
+  "rules_emitted": 946,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-hu-hufilter.json",
+    "total": 147,
+    "counts": {
+      "scriptlets": 54,
+      "procedural": 76,
+      "styles": 0,
+      "html": 15,
+      "raw_js": 0,
+      "redirects": 2
+    },
+    "sha256": "120f81c12b80479545b2ee4497422d884c06f19137bf0333016f7c8886b4cfad"
+  }
+}

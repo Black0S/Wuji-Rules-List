@@ -1,0 +1,78 @@
+{
+  "id": "adguard-popups",
+  "source_file": "AdGuard-Popup-Overlays.txt",
+  "source_name": "AdGuard – Popup Overlays",
+  "source_sha256": "c290a42dfab21a7897c24e8d5662dc6a1cc863003fad1f1cc3af9f6b0adf07e5",
+  "source_group": "Nuisances",
+  "source_homepage": "https://github.com/AdguardTeam/AdguardFilters#adguard-filters",
+  "source_license": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
+  "source_title": "AdGuard Popups filter",
+  "source_version": "2.0.89.72",
+  "source_url": "https://filters.adtidy.org/extension/ublock/filters/19.txt",
+  "format": "adblock",
+  "converted_at": "2026-12-12T19:34:01+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 24138,
+  "rules_in": 22904,
+  "rules_out": 19213,
+  "coverage_pct": 79.04,
+  "breakdown": {
+    "block": 1593,
+    "block_document": 1,
+    "block_cookies": 0,
+    "css_display_none": 16976,
+    "css_selectors": 15868,
+    "ignore_previous_rules": 606,
+    "generichide": 36,
+    "specifichide_domains": 0,
+    "urlblock": 0
+  },
+  "skipped_total": 4551,
+  "skipped_reasons": {
+    "pseudo-classe CSS etendue": 3435,
+    "scriptlet ou filtrage HTML": 1095,
+    "modificateur non supporte: $permissions": 8,
+    "injection de style (non supportee)": 5,
+    "modificateur non supporte: $removeparam": 2,
+    "inclusions et exclusions de domaine": 2,
+    "directive $badfilter (retractation appliquee)": 1,
+    "modificateur non supporte: $redirect-rule": 1,
+    "modificateur non supporte: $redirect": 1,
+    "joker de TLD avec exclusion": 1
+  },
+  "notes": {
+    "joker de TLD traduit en if-frame-url (Safari 26+)": 169,
+    "$redirect traduit en blocage (substitut rejoue par Wuji)": 67,
+    "modificateur sans effet sous WebKit: $important": 29,
+    "doublon fusionne": 9,
+    "$domain traduit en if-frame-url (Safari 26+)": 4,
+    "vers l'annexe: inclusions et exclusions de domaine": 2,
+    "alternation eclatee en 3 regles": 1,
+    "vers l'annexe: joker de TLD avec exclusion": 1
+  },
+  "outputs": [
+    {
+      "file": "Webkit-AdGuard-Popup-Overlays.json",
+      "rules": 19213,
+      "bytes": 3471456
+    }
+  ],
+  "rules_emitted": 19213,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-AdGuard-Popup-Overlays.json",
+    "total": 4851,
+    "counts": {
+      "scriptlets": 1095,
+      "procedural": 3685,
+      "styles": 0,
+      "html": 0,
+      "raw_js": 0,
+      "redirects": 69,
+      "removeparams": 2
+    },
+    "sha256": "9fd9bbeb5b6185a5c7e43770a5dd0c1b7b3ba618bf60dc5152e909ab703a14ac"
+  }
+}

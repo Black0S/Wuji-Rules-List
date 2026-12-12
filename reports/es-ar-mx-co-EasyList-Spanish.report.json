@@ -1,0 +1,63 @@
+{
+  "id": "easylist-spanish",
+  "source_file": "es-ar-mx-co-EasyList-Spanish.txt",
+  "source_name": "🇪🇸es 🇦🇷ar 🇲🇽mx 🇨🇴co: EasyList Spanish",
+  "source_sha256": "57fc9c187e09ebd46c8efc3e891cde6bb2fe61f8b7bad37da3ecc3b1c9b7b67c",
+  "source_group": "Régions",
+  "source_homepage": "https://forums.lanik.us/viewforum.php?f=103",
+  "source_license": "",
+  "source_title": "EasyList Spanish",
+  "source_version": "202612121922",
+  "source_url": "https://easylist-downloads.adblockplus.org/easylistspanish.txt",
+  "format": "adblock",
+  "converted_at": "2026-12-12T19:34:06+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 2728,
+  "rules_in": 2657,
+  "rules_out": 2659,
+  "coverage_pct": 99.1,
+  "breakdown": {
+    "block": 657,
+    "block_document": 0,
+    "block_cookies": 0,
+    "css_display_none": 1941,
+    "css_selectors": 1916,
+    "ignore_previous_rules": 58,
+    "generichide": 2,
+    "specifichide_domains": 0,
+    "urlblock": 0
+  },
+  "skipped_total": 30,
+  "skipped_reasons": {
+    "selecteur CSS etendu (#?#)": 28,
+    "pseudo-classe CSS etendue": 2
+  },
+  "notes": {
+    "joker de TLD traduit en if-frame-url (Safari 26+)": 6,
+    "alternation eclatee en 8 regles": 2,
+    "alternation eclatee en 5 regles": 1
+  },
+  "outputs": [
+    {
+      "file": "Webkit-es-ar-mx-co-EasyList-Spanish.json",
+      "rules": 2659,
+      "bytes": 437223
+    }
+  ],
+  "rules_emitted": 2659,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-es-ar-mx-co-EasyList-Spanish.json",
+    "total": 42,
+    "counts": {
+      "scriptlets": 0,
+      "procedural": 42,
+      "styles": 0,
+      "html": 0,
+      "raw_js": 0
+    },
+    "sha256": "70322fd77cdea987c08e7b2bc5790e803df00287fd6e1e8868e2d27b854f73fa"
+  }
+}

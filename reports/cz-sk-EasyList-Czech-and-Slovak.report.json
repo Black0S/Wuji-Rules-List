@@ -1,0 +1,69 @@
+{
+  "id": "easylist-czech-and-slovak",
+  "source_file": "cz-sk-EasyList-Czech-and-Slovak.txt",
+  "source_name": "🇨🇿cz 🇸🇰sk: EasyList Czech and Slovak",
+  "source_sha256": "519a5f1adf93506f470f4277ade457c85fa802dc96015412c90cbea42dfbe56f",
+  "source_group": "Régions",
+  "source_homepage": "https://github.com/tomasko126/easylistczechandslovak",
+  "source_license": "CC-BY-SA v4.0",
+  "source_title": "Easylist Czech and Slovak filter list",
+  "source_version": "",
+  "source_url": "https://raw.githubusercontent.com/tomasko126/easylistczechandslovak/master/filters.txt",
+  "format": "adblock",
+  "converted_at": "2026-12-12T19:34:06+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 795,
+  "rules_in": 733,
+  "rules_out": 468,
+  "coverage_pct": 84.17,
+  "breakdown": {
+    "block": 218,
+    "block_document": 1,
+    "block_cookies": 0,
+    "css_display_none": 216,
+    "css_selectors": 366,
+    "ignore_previous_rules": 21,
+    "generichide": 11,
+    "specifichide_domains": 0,
+    "urlblock": 0
+  },
+  "skipped_total": 104,
+  "skipped_reasons": {
+    "scriptlet ou filtrage HTML": 48,
+    "pseudo-classe CSS etendue": 31,
+    "selecteur CSS etendu (#?#)": 18,
+    "injection de style / scriptlet (#$#)": 2,
+    "modificateur non supporte: $csp": 2,
+    "modificateur non supporte: $redirect-rule": 2,
+    "directive $badfilter (retractation appliquee)": 1
+  },
+  "notes": {
+    "$redirect traduit en blocage (substitut rejoue par Wuji)": 5,
+    "modificateur sans effet sous WebKit: $important": 1
+  },
+  "outputs": [
+    {
+      "file": "Webkit-cz-sk-EasyList-Czech-and-Slovak.json",
+      "rules": 468,
+      "bytes": 68949
+    }
+  ],
+  "rules_emitted": 468,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-cz-sk-EasyList-Czech-and-Slovak.json",
+    "total": 118,
+    "counts": {
+      "scriptlets": 47,
+      "procedural": 61,
+      "styles": 0,
+      "html": 1,
+      "raw_js": 2,
+      "redirects": 7,
+      "csp": 2
+    },
+    "sha256": "88c5de9a2a394b3a3067b187e4a7ebf6dfa7e1abddecfb5c7cd3e9221b7dd4a3"
+  }
+}
