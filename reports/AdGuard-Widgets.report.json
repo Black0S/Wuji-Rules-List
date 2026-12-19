@@ -1,0 +1,69 @@
+{
+  "id": "adguard-widgets",
+  "source_file": "AdGuard-Widgets.txt",
+  "source_name": "AdGuard – Widgets",
+  "source_sha256": "18c603ace11c12949d480e27da3a6478c814fdd989d54daa873aba1269f39ce3",
+  "source_group": "Nuisances",
+  "source_homepage": "https://github.com/AdguardTeam/AdguardFilters#adguard-filters",
+  "source_license": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
+  "source_title": "AdGuard Widgets filter",
+  "source_version": "2.0.15.94",
+  "source_url": "https://filters.adtidy.org/extension/ublock/filters/22.txt",
+  "format": "adblock",
+  "converted_at": "2026-12-19T09:59:21+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 3073,
+  "rules_in": 2779,
+  "rules_out": 2441,
+  "coverage_pct": 94.78,
+  "breakdown": {
+    "block": 829,
+    "block_document": 0,
+    "block_cookies": 0,
+    "css_display_none": 1576,
+    "css_selectors": 1770,
+    "ignore_previous_rules": 35,
+    "generichide": 0,
+    "specifichide_domains": 0,
+    "urlblock": 0
+  },
+  "skipped_total": 143,
+  "skipped_reasons": {
+    "pseudo-classe CSS etendue": 132,
+    "scriptlet ou filtrage HTML": 9,
+    "injection de style (non supportee)": 1,
+    "modificateur non supporte: $removeparam": 1
+  },
+  "notes": {
+    "joker de TLD traduit en if-frame-url (Safari 26+)": 4,
+    "modificateur sans effet sous WebKit: $important": 3,
+    "doublon fusionne": 2,
+    "$redirect traduit en blocage (substitut rejoue par Wuji)": 1,
+    "$domain traduit en if-frame-url (Safari 26+)": 1
+  },
+  "outputs": [
+    {
+      "file": "Webkit-AdGuard-Widgets.json",
+      "rules": 2441,
+      "bytes": 399165
+    }
+  ],
+  "rules_emitted": 2441,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-AdGuard-Widgets.json",
+    "total": 144,
+    "counts": {
+      "scriptlets": 9,
+      "procedural": 133,
+      "styles": 0,
+      "html": 0,
+      "raw_js": 0,
+      "redirects": 1,
+      "removeparams": 1
+    },
+    "sha256": "5b37e15fbf0e38951e35fe42618b40c000fd61995a9b8067f2bec6229b20df26"
+  }
+}

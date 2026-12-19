@@ -1,0 +1,60 @@
+{
+  "id": "ubo-fanboy-ai-suggestions",
+  "source_file": "EasyList-AI-Widgets.txt",
+  "source_name": "EasyList – AI Widgets",
+  "source_sha256": "817d014d63745b66a096e52053cd4109bb392aed4c28d39c0383de5d212f3f65",
+  "source_group": "Nuisances",
+  "source_homepage": "https://github.com/easylist/easylist#fanboy-lists",
+  "source_license": "",
+  "source_title": "EasyList – Anti AI Suggestions",
+  "source_version": "",
+  "source_url": "https://ublockorigin.github.io/uAssets/thirdparties/easylist-ai.txt",
+  "format": "adblock",
+  "converted_at": "2026-12-19T09:59:21+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 319,
+  "rules_in": 300,
+  "rules_out": 190,
+  "coverage_pct": 89.33,
+  "breakdown": {
+    "block": 33,
+    "block_document": 0,
+    "block_cookies": 0,
+    "css_display_none": 156,
+    "css_selectors": 235,
+    "ignore_previous_rules": 0,
+    "generichide": 0,
+    "specifichide_domains": 0,
+    "urlblock": 0
+  },
+  "skipped_total": 32,
+  "skipped_reasons": {
+    "selecteur CSS etendu (#?#)": 32
+  },
+  "notes": {
+    "joker de TLD traduit en if-frame-url (Safari 26+)": 1
+  },
+  "outputs": [
+    {
+      "file": "Webkit-EasyList-AI-Widgets.json",
+      "rules": 190,
+      "bytes": 32961
+    }
+  ],
+  "rules_emitted": 190,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-EasyList-AI-Widgets.json",
+    "total": 32,
+    "counts": {
+      "scriptlets": 0,
+      "procedural": 32,
+      "styles": 0,
+      "html": 0,
+      "raw_js": 0
+    },
+    "sha256": "937a1430b04939cff0f4cf46baf4ded6501c58ffe3d67916a067ae5acd6cc207"
+  }
+}

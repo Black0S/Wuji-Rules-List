@@ -1,0 +1,56 @@
+{
+  "id": "ubo-pol-3",
+  "source_file": "pl-CERT-PL-s-Warning-List.txt",
+  "source_name": "🇵🇱pl: CERT.PL's Warning List",
+  "source_sha256": "08b9a312ca81ac5e754830cda276e4dd0b57dca5bc83f61fc54ac4c01cc8739e",
+  "source_group": "Régions",
+  "source_homepage": "https://cert.pl/lista-ostrzezen/",
+  "source_license": "",
+  "source_title": "CERT.PL's Warning List",
+  "source_version": "202612190955",
+  "source_url": "https://hole.cert.pl/domains/v2/domains_ublock.txt",
+  "format": "adblock",
+  "converted_at": "2026-12-19T09:59:28+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 25651,
+  "rules_in": 25647,
+  "rules_out": 25648,
+  "coverage_pct": 100.0,
+  "breakdown": {
+    "block": 25647,
+    "block_document": 0,
+    "block_cookies": 0,
+    "css_display_none": 0,
+    "css_selectors": 0,
+    "ignore_previous_rules": 0,
+    "generichide": 0,
+    "specifichide_domains": 0,
+    "urlblock": 0
+  },
+  "skipped_total": 0,
+  "skipped_reasons": {},
+  "notes": {},
+  "outputs": [
+    {
+      "file": "Webkit-pl-CERT-PL-s-Warning-List.json",
+      "rules": 25648,
+      "bytes": 2024084
+    }
+  ],
+  "rules_emitted": 25648,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": null,
+    "total": 0,
+    "counts": {
+      "scriptlets": 0,
+      "procedural": 0,
+      "styles": 0,
+      "html": 0,
+      "raw_js": 0
+    },
+    "sha256": ""
+  }
+}

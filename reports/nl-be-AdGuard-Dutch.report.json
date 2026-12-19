@@ -1,0 +1,67 @@
+{
+  "id": "adguard-dutch",
+  "source_file": "nl-be-AdGuard-Dutch.txt",
+  "source_name": "🇳🇱nl 🇧🇪be: AdGuard Dutch",
+  "source_sha256": "a28118c7a96f3d7160678ef77b988db20a1ff6423b06f9be289a0ff063a04671",
+  "source_group": "Régions",
+  "source_homepage": "https://github.com/AdguardTeam/AdguardFilters#adguard-filters",
+  "source_license": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
+  "source_title": "AdGuard Dutch filter",
+  "source_version": "2.0.9.54",
+  "source_url": "https://filters.adtidy.org/extension/ublock/filters/8.txt",
+  "format": "adblock",
+  "converted_at": "2026-12-19T09:59:28+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 2188,
+  "rules_in": 1972,
+  "rules_out": 1845,
+  "coverage_pct": 92.8,
+  "breakdown": {
+    "block": 523,
+    "block_document": 0,
+    "block_cookies": 0,
+    "css_display_none": 1264,
+    "css_selectors": 1250,
+    "ignore_previous_rules": 55,
+    "generichide": 2,
+    "specifichide_domains": 0,
+    "urlblock": 0
+  },
+  "skipped_total": 87,
+  "skipped_reasons": {
+    "pseudo-classe CSS etendue": 58,
+    "scriptlet ou filtrage HTML": 28,
+    "regle cosmetique entierement exceptee": 1
+  },
+  "notes": {
+    "doublon fusionne": 30,
+    "$redirect traduit en blocage (substitut rejoue par Wuji)": 7,
+    "joker de TLD traduit en if-frame-url (Safari 26+)": 2,
+    "modificateur sans effet sous WebKit: $important": 2,
+    "alternation eclatee en 8 regles": 1
+  },
+  "outputs": [
+    {
+      "file": "Webkit-nl-be-AdGuard-Dutch.json",
+      "rules": 1845,
+      "bytes": 289070
+    }
+  ],
+  "rules_emitted": 1845,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-nl-be-AdGuard-Dutch.json",
+    "total": 125,
+    "counts": {
+      "scriptlets": 28,
+      "procedural": 90,
+      "styles": 0,
+      "html": 0,
+      "raw_js": 0,
+      "redirects": 7
+    },
+    "sha256": "518204d56ba4cac007fc973605a5ee6aa7fa68f851f338187b1185a00cefc19b"
+  }
+}

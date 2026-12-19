@@ -1,0 +1,63 @@
+{
+  "id": "easylist-spanish",
+  "source_file": "es-ar-mx-co-EasyList-Spanish.txt",
+  "source_name": "🇪🇸es 🇦🇷ar 🇲🇽mx 🇨🇴co: EasyList Spanish",
+  "source_sha256": "686b7148768fe557304ab76372f1fdb08562adec335d2e7931c95ea003a1da2d",
+  "source_group": "Régions",
+  "source_homepage": "https://forums.lanik.us/viewforum.php?f=103",
+  "source_license": "",
+  "source_title": "EasyList Spanish",
+  "source_version": "202612190952",
+  "source_url": "https://easylist-downloads.adblockplus.org/easylistspanish.txt",
+  "format": "adblock",
+  "converted_at": "2026-12-19T09:59:26+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 2729,
+  "rules_in": 2658,
+  "rules_out": 2659,
+  "coverage_pct": 99.06,
+  "breakdown": {
+    "block": 657,
+    "block_document": 0,
+    "block_cookies": 0,
+    "css_display_none": 1941,
+    "css_selectors": 1916,
+    "ignore_previous_rules": 58,
+    "generichide": 2,
+    "specifichide_domains": 0,
+    "urlblock": 0
+  },
+  "skipped_total": 31,
+  "skipped_reasons": {
+    "selecteur CSS etendu (#?#)": 29,
+    "pseudo-classe CSS etendue": 2
+  },
+  "notes": {
+    "joker de TLD traduit en if-frame-url (Safari 26+)": 6,
+    "alternation eclatee en 8 regles": 2,
+    "alternation eclatee en 5 regles": 1
+  },
+  "outputs": [
+    {
+      "file": "Webkit-es-ar-mx-co-EasyList-Spanish.json",
+      "rules": 2659,
+      "bytes": 437223
+    }
+  ],
+  "rules_emitted": 2659,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-es-ar-mx-co-EasyList-Spanish.json",
+    "total": 43,
+    "counts": {
+      "scriptlets": 0,
+      "procedural": 43,
+      "styles": 0,
+      "html": 0,
+      "raw_js": 0
+    },
+    "sha256": "a6a681df1241ba7c4d1f1dcfdf4dcf7911a3b667bbf247165098041938ef9d5c"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "id": "adguard-turkish",
+  "source_file": "tr-AdGuard-Turkish.txt",
+  "source_name": "🇹🇷tr: AdGuard Turkish",
+  "source_sha256": "ccde46e5d72f62e1d61367f04abef5f1e6ddc4d488fcb6bdcb7fb6ed23d2435f",
+  "source_group": "Régions",
+  "source_homepage": "https://github.com/AdguardTeam/AdguardFilters#adguard-filters",
+  "source_license": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
+  "source_title": "AdGuard Turkish filter",
+  "source_version": "2.0.70.83",
+  "source_url": "https://filters.adtidy.org/extension/ublock/filters/13.txt",
+  "format": "adblock",
+  "converted_at": "2026-12-19T09:59:29+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 8082,
+  "rules_in": 6873,
+  "rules_out": 6270,
+  "coverage_pct": 87.34,
+  "breakdown": {
+    "block": 1620,
+    "block_document": 0,
+    "block_cookies": 0,
+    "css_display_none": 4527,
+    "css_selectors": 4261,
+    "ignore_previous_rules": 111,
+    "generichide": 11,
+    "specifichide_domains": 0,
+    "urlblock": 0
+  },
+  "skipped_total": 856,
+  "skipped_reasons": {
+    "pseudo-classe CSS etendue": 458,
+    "scriptlet ou filtrage HTML": 360,
+    "domaine cosmetique non exprimable (joker de TLD)": 28,
+    "modificateur inconnu: $_": 3,
+    "assertion de regex (lookahead / lookbehind)": 2,
+    "$domain inexprimable (regex ou joker)": 2,
+    "modificateur non supporte: $redirect-rule": 1,
+    "regle cosmetique entierement exceptee": 1,
+    "caractere de controle dans le selecteur": 1
+  },
+  "notes": {
+    "joker de TLD traduit en if-frame-url (Safari 26+)": 460,
+    "$domain traduit en if-frame-url (Safari 26+)": 44,
+    "$redirect traduit en blocage (substitut rejoue par Wuji)": 36,
+    "vers l'annexe: domaine cosmetique non exprimable (joker de TLD)": 28,
+    "modificateur sans effet sous WebKit: $important": 8,
+    "alternation eclatee en 2 regles": 7,
+    "modificateur sans effet sous WebKit: $all": 5,
+    "alternation eclatee en 4 regles": 2,
+    "doublon fusionne": 2,
+    "$denyallow: 3 exception(s) emises apres le blocage": 1,
+    "alternation eclatee en 7 regles": 1,
+    "alternation eclatee en 21 regles": 1,
+    "alternation eclatee en 10 regles": 1,
+    "alternation eclatee en 6 regles": 1,
+    "alternation eclatee en 3 regles": 1
+  },
+  "outputs": [
+    {
+      "file": "Webkit-tr-AdGuard-Turkish.json",
+      "rules": 6270,
+      "bytes": 1146975
+    }
+  ],
+  "rules_emitted": 6270,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-tr-AdGuard-Turkish.json",
+    "total": 954,
+    "counts": {
+      "scriptlets": 360,
+      "procedural": 557,
+      "styles": 0,
+      "html": 0,
+      "raw_js": 0,
+      "redirects": 37
+    },
+    "sha256": "f980bead0de8a27f9b7be7495561c9e5ee3bef2b7df565a96edb0fc9fdb60876"
+  }
+}

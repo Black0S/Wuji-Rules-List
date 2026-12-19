@@ -1,0 +1,76 @@
+{
+  "id": "easylist",
+  "source_file": "EasyList.txt",
+  "source_name": "EasyList",
+  "source_sha256": "8db5d0d1010d567c06ee0b0c25592d7bc8d31df335af04530a819b2b484fb5e2",
+  "source_group": "Publicités",
+  "source_homepage": "https://easylist.to/",
+  "source_license": "",
+  "source_title": "EasyList",
+  "source_version": "",
+  "source_url": "https://ublockorigin.github.io/uAssets/thirdparties/easylist.txt",
+  "format": "adblock",
+  "converted_at": "2026-12-19T09:59:25+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 83296,
+  "rules_in": 83013,
+  "rules_out": 69027,
+  "coverage_pct": 99.17,
+  "breakdown": {
+    "block": 56763,
+    "block_document": 561,
+    "block_cookies": 0,
+    "css_display_none": 10950,
+    "css_selectors": 24249,
+    "ignore_previous_rules": 585,
+    "generichide": 167,
+    "specifichide_domains": 0,
+    "urlblock": 0
+  },
+  "skipped_total": 372,
+  "skipped_reasons": {
+    "selecteur CSS etendu (#?#)": 294,
+    "injection de style (non supportee)": 45,
+    "repetition de `.` trop longue pour WebKit": 9,
+    "modificateur inconnu: $rewrite": 8,
+    "pseudo-classe CSS etendue": 6,
+    "ancre `|` en milieu de motif": 3,
+    "modificateur non supporte: $csp": 3,
+    "expansion d'alternation trop large": 2,
+    "joker de TLD avec exclusion": 1,
+    "$domain inexprimable (regex ou joker)": 1
+  },
+  "notes": {
+    "joker de TLD traduit en if-frame-url (Safari 26+)": 315,
+    "alternation eclatee en 14 regles": 1,
+    "alternation eclatee en 2 regles": 1,
+    "alternation eclatee en 4 regles": 1,
+    "alternation eclatee en 8 regles": 1,
+    "doublon fusionne": 1,
+    "vers l'annexe: joker de TLD avec exclusion": 1
+  },
+  "outputs": [
+    {
+      "file": "Webkit-EasyList.json",
+      "rules": 69027,
+      "bytes": 8853123
+    }
+  ],
+  "rules_emitted": 69027,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-EasyList.json",
+    "total": 688,
+    "counts": {
+      "scriptlets": 0,
+      "procedural": 639,
+      "styles": 46,
+      "html": 0,
+      "raw_js": 0,
+      "csp": 3
+    },
+    "sha256": "ccca5e651135ec8a458ab464a8accd00bcbf5266dc5bb17485deb78227382fdf"
+  }
+}

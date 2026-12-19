@@ -1,0 +1,77 @@
+{
+  "id": "adguard-ukrainian",
+  "source_file": "ua-AdGuard-Ukrainian.txt",
+  "source_name": "🇺🇦ua: AdGuard Ukrainian",
+  "source_sha256": "cf430a96058026baac644bd71d48acbbc27ff5f5accd48ba94d05ca40dab5e9b",
+  "source_group": "Régions",
+  "source_homepage": "https://github.com/AdguardTeam/AdguardFilters#adguard-filters",
+  "source_license": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
+  "source_title": "AdGuard Ukrainian filter",
+  "source_version": "2.0.9.74",
+  "source_url": "https://filters.adtidy.org/extension/ublock/filters/23.txt",
+  "format": "adblock",
+  "converted_at": "2026-12-19T09:59:30+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 5849,
+  "rules_in": 5316,
+  "rules_out": 4673,
+  "coverage_pct": 97.2,
+  "breakdown": {
+    "block": 3090,
+    "block_document": 3,
+    "block_cookies": 0,
+    "css_display_none": 1510,
+    "css_selectors": 2005,
+    "ignore_previous_rules": 67,
+    "generichide": 2,
+    "specifichide_domains": 0,
+    "urlblock": 0
+  },
+  "skipped_total": 164,
+  "skipped_reasons": {
+    "pseudo-classe CSS etendue": 117,
+    "scriptlet ou filtrage HTML": 37,
+    "modificateur inconnu: $_": 3,
+    "modificateur non supporte: $removeparam": 3,
+    "repetition trop longue une fois developpee": 2,
+    "ancre `|` en milieu de motif": 1,
+    "assertion de regex (lookahead / lookbehind)": 1
+  },
+  "notes": {
+    "modificateur sans effet sous WebKit: $all": 30,
+    "$redirect traduit en blocage (substitut rejoue par Wuji)": 18,
+    "modificateur sans effet sous WebKit: $important": 14,
+    "joker de TLD traduit en if-frame-url (Safari 26+)": 7,
+    "doublon fusionne": 4,
+    "alternation eclatee en 5 regles": 3,
+    "alternation eclatee en 3 regles": 3,
+    "alternation eclatee en 6 regles": 1,
+    "alternation eclatee en 2 regles": 1,
+    "alternation eclatee en 8 regles": 1
+  },
+  "outputs": [
+    {
+      "file": "Webkit-ua-AdGuard-Ukrainian.json",
+      "rules": 4673,
+      "bytes": 683662
+    }
+  ],
+  "rules_emitted": 4673,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-ua-AdGuard-Ukrainian.json",
+    "total": 187,
+    "counts": {
+      "scriptlets": 37,
+      "procedural": 129,
+      "styles": 0,
+      "html": 0,
+      "raw_js": 0,
+      "redirects": 18,
+      "removeparams": 3
+    },
+    "sha256": "b7d42776a7b7bed74f29aa03edf6187539a7e63865186a015730576252a7ad7e"
+  }
+}
