@@ -1,0 +1,53 @@
+{
+  "id": "ubo-ublock-experimental",
+  "source_file": "uBlock-filters-Experimental.txt",
+  "source_name": "uBlock filters – Experimental",
+  "source_sha256": "8f5ae11cbc9f7d0a076e871d8acd24187b8a254a4d417eff8ca46be2013bd10f",
+  "source_group": "uBlock Origin",
+  "source_homepage": "https://github.com/uBlockOrigin/uAssets",
+  "source_license": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
+  "source_title": "uBlock filters – Experimental",
+  "source_version": "",
+  "source_url": "https://ublockorigin.github.io/uAssets/filters/experimental.txt",
+  "format": "adblock",
+  "converted_at": "2026-12-25T11:29:07+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 29,
+  "rules_in": 9,
+  "rules_out": 0,
+  "coverage_pct": 0.0,
+  "breakdown": {
+    "block": 0,
+    "block_document": 0,
+    "block_cookies": 0,
+    "css_display_none": 0,
+    "css_selectors": 0,
+    "ignore_previous_rules": 0,
+    "generichide": 0,
+    "specifichide_domains": 0,
+    "urlblock": 0
+  },
+  "skipped_total": 7,
+  "skipped_reasons": {
+    "scriptlet ou filtrage HTML": 6,
+    "pseudo-classe CSS etendue": 1
+  },
+  "notes": {},
+  "outputs": [],
+  "rules_emitted": 0,
+  "published": false,
+  "unpublished_reason": "rendement nul ou negligeable (0 regles pour 9 entrees)",
+  "extended": {
+    "file": "extended/Extended-uBlock-filters-Experimental.json",
+    "total": 9,
+    "counts": {
+      "scriptlets": 8,
+      "procedural": 1,
+      "styles": 0,
+      "html": 0,
+      "raw_js": 0
+    },
+    "sha256": "3f636a15d0e8fd635c379713940e0899348b9db7ca37d9a0ec83ee84aac4616e"
+  }
+}

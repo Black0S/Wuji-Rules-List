@@ -1,0 +1,59 @@
+{
+  "id": "indianlist",
+  "source_file": "in-lk-np-IndianList.txt",
+  "source_name": "🇮🇳in 🇱🇰lk 🇳🇵np: IndianList",
+  "source_sha256": "6b93b964ded97e3dab8e62fbab45a32464b229c43968c002b6589cdebaab1992",
+  "source_group": "Régions",
+  "source_homepage": "https://github.com/mediumkreation/IndianList",
+  "source_license": "",
+  "source_title": "IndianList",
+  "source_version": "202612251122",
+  "source_url": "https://easylist-downloads.adblockplus.org/indianlist.txt",
+  "format": "adblock",
+  "converted_at": "2026-12-25T11:29:03+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 10904,
+  "rules_in": 10879,
+  "rules_out": 15651,
+  "coverage_pct": 98.12,
+  "breakdown": {
+    "block": 5437,
+    "block_document": 0,
+    "block_cookies": 0,
+    "css_display_none": 10131,
+    "css_selectors": 5156,
+    "ignore_previous_rules": 82,
+    "generichide": 0,
+    "specifichide_domains": 0,
+    "urlblock": 0
+  },
+  "skipped_total": 197,
+  "skipped_reasons": {
+    "selecteur CSS etendu (#?#)": 195,
+    "ancre `|` en milieu de motif": 2
+  },
+  "notes": {},
+  "outputs": [
+    {
+      "file": "Webkit-in-lk-np-IndianList.json",
+      "rules": 15651,
+      "bytes": 2414181
+    }
+  ],
+  "rules_emitted": 15651,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-in-lk-np-IndianList.json",
+    "total": 202,
+    "counts": {
+      "scriptlets": 0,
+      "procedural": 202,
+      "styles": 0,
+      "html": 0,
+      "raw_js": 0
+    },
+    "sha256": "6fefa3c963e71b8050eb906d09cc53e31b793c1eb8f29049100ba5ead7c108c6"
+  }
+}

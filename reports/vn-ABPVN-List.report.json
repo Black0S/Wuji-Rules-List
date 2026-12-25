@@ -1,0 +1,67 @@
+{
+  "id": "ubo-vie-1",
+  "source_file": "vn-ABPVN-List.txt",
+  "source_name": "🇻🇳vn: ABPVN List",
+  "source_sha256": "3c324716d307439441b2dd24e8469d1ff770e0b78e3553e7207a2728cfd31634",
+  "source_group": "Régions",
+  "source_homepage": "https://abpvn.com/",
+  "source_license": "GPLv3 (https://github.com/abpvn/abpvn/blob/master/LICENSE)",
+  "source_title": "ABPVN List | Ublock Origin",
+  "source_version": "20261225130238617",
+  "source_url": "https://raw.githubusercontent.com/abpvn/abpvn/master/filter/abpvn_ublock.txt",
+  "format": "adblock",
+  "converted_at": "2026-12-25T11:29:07+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 1219,
+  "rules_in": 1192,
+  "rules_out": 882,
+  "coverage_pct": 89.18,
+  "breakdown": {
+    "block": 340,
+    "block_document": 0,
+    "block_cookies": 0,
+    "css_display_none": 485,
+    "css_selectors": 667,
+    "ignore_previous_rules": 31,
+    "generichide": 25,
+    "specifichide_domains": 0,
+    "urlblock": 0
+  },
+  "skipped_total": 110,
+  "skipped_reasons": {
+    "scriptlet ou filtrage HTML": 88,
+    "modificateur inconnu: $rewrite": 7,
+    "pseudo-classe CSS etendue": 7,
+    "modificateur non supporte: $csp": 6,
+    "selecteur CSS etendu (#?#)": 1,
+    "regex hors du sous-ensemble WebKit": 1
+  },
+  "notes": {
+    "$redirect traduit en blocage (substitut rejoue par Wuji)": 1
+  },
+  "outputs": [
+    {
+      "file": "Webkit-vn-ABPVN-List.json",
+      "rules": 882,
+      "bytes": 138960
+    }
+  ],
+  "rules_emitted": 882,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-vn-ABPVN-List.json",
+    "total": 122,
+    "counts": {
+      "scriptlets": 88,
+      "procedural": 27,
+      "styles": 0,
+      "html": 0,
+      "raw_js": 0,
+      "csp": 6,
+      "redirects": 1
+    },
+    "sha256": "c9219d39148fd8959fbe20bc0a32b8c8409f2889c6ec3b384f2e6f73926a878f"
+  }
+}

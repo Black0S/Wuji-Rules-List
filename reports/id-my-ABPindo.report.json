@@ -1,0 +1,70 @@
+{
+  "id": "ubo-idn-0",
+  "source_file": "id-my-ABPindo.txt",
+  "source_name": "🇮🇩id 🇲🇾my: ABPindo",
+  "source_sha256": "ecda7caf5b520bc0e7bdcdfbc89dbe9c5fef0090fbda5a222ecbe4714cda2464",
+  "source_group": "Régions",
+  "source_homepage": "https://github.com/ABPindo/indonesianadblockrules",
+  "source_license": "https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE",
+  "source_title": "ABPindo",
+  "source_version": "202612251127",
+  "source_url": "https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/subscriptions/abpindo.txt",
+  "format": "adblock",
+  "converted_at": "2026-12-25T11:29:02+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 10553,
+  "rules_in": 10499,
+  "rules_out": 5614,
+  "coverage_pct": 98.85,
+  "breakdown": {
+    "block": 4373,
+    "block_document": 0,
+    "block_cookies": 0,
+    "css_display_none": 1221,
+    "css_selectors": 5986,
+    "ignore_previous_rules": 7,
+    "generichide": 12,
+    "specifichide_domains": 1,
+    "urlblock": 0
+  },
+  "skipped_total": 110,
+  "skipped_reasons": {
+    "scriptlet ou filtrage HTML": 52,
+    "pseudo-classe CSS etendue": 31,
+    "selecteur CSS etendu (#?#)": 14,
+    "modificateur inconnu: $rewrite": 12,
+    "joker de TLD avec exclusion": 1
+  },
+  "notes": {
+    "joker de TLD traduit en if-frame-url (Safari 26+)": 176,
+    "$redirect traduit en blocage (substitut rejoue par Wuji)": 11,
+    "$domain traduit en if-frame-url (Safari 26+)": 9,
+    "modificateur sans effet sous WebKit: $all": 1,
+    "vers l'annexe: joker de TLD avec exclusion": 1,
+    "$specifichide sur un chemin: non exprimable, ignore": 1
+  },
+  "outputs": [
+    {
+      "file": "Webkit-id-my-ABPindo.json",
+      "rules": 5614,
+      "bytes": 924102
+    }
+  ],
+  "rules_emitted": 5614,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-id-my-ABPindo.json",
+    "total": 120,
+    "counts": {
+      "scriptlets": 51,
+      "procedural": 57,
+      "styles": 0,
+      "html": 1,
+      "raw_js": 0,
+      "redirects": 11
+    },
+    "sha256": "3d049d9437c9f1d3a0fb1652cb10cb764bd24b5ae52620cd0fe74df27714d8f7"
+  }
+}

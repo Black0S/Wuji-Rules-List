@@ -1,0 +1,83 @@
+{
+  "id": "ublock-origin-quick-fixes",
+  "source_file": "uBlock-filters-Quick-fixes.txt",
+  "source_name": "uBlock filters – Quick fixes",
+  "source_sha256": "197540ba8fb0c3e7a12f722c673bc1543876f9729fcd01415c3ba7fed054083e",
+  "source_group": "uBlock Origin",
+  "source_homepage": "https://github.com/uBlockOrigin/uAssets",
+  "source_license": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
+  "source_title": "uBlock₀ filters – Quick fixes",
+  "source_version": "",
+  "source_url": "https://ublockorigin.github.io/uAssets/filters/quick-fixes.txt",
+  "format": "adblock",
+  "converted_at": "2026-12-25T11:29:07+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 687,
+  "rules_in": 498,
+  "rules_out": 149,
+  "coverage_pct": 34.74,
+  "breakdown": {
+    "block": 64,
+    "block_document": 7,
+    "block_cookies": 0,
+    "css_display_none": 43,
+    "css_selectors": 68,
+    "ignore_previous_rules": 29,
+    "generichide": 5,
+    "specifichide_domains": 0,
+    "urlblock": 0
+  },
+  "skipped_total": 354,
+  "skipped_reasons": {
+    "scriptlet ou filtrage HTML": 272,
+    "pseudo-classe CSS etendue": 31,
+    "injection de style (non supportee)": 17,
+    "modificateur non supporte: $replace": 9,
+    "directive $badfilter (retractation appliquee)": 6,
+    "modificateur non supporte: $redirect-rule": 6,
+    "modificateur non supporte: $uritransform": 4,
+    "modificateur non supporte: $header": 3,
+    "ancre `|` en milieu de motif": 2,
+    "assertion de regex (lookahead / lookbehind)": 1,
+    "modificateur non supporte: $strict3p": 1,
+    "erreur de parsing (KeyError)": 1,
+    "modificateur non supporte: $csp": 1
+  },
+  "notes": {
+    "$domain traduit en if-frame-url (Safari 26+)": 12,
+    "$redirect traduit en blocage (substitut rejoue par Wuji)": 9,
+    "modificateur sans effet sous WebKit: $important": 8,
+    "alternation eclatee en 3 regles": 1,
+    "$denyallow: 29 exception(s) emises apres le blocage": 1,
+    "alternation eclatee en 6 regles": 1,
+    "joker de TLD traduit en if-frame-url (Safari 26+)": 1,
+    "$denyallow: 1 exception(s) emises apres le blocage": 1,
+    "annexe: portee inexprimable (domaine illisible)": 1,
+    "modificateur sans effet sous WebKit: $all": 1
+  },
+  "outputs": [
+    {
+      "file": "Webkit-uBlock-filters-Quick-fixes.json",
+      "rules": 149,
+      "bytes": 41046
+    }
+  ],
+  "rules_emitted": 149,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-uBlock-filters-Quick-fixes.json",
+    "total": 343,
+    "counts": {
+      "scriptlets": 267,
+      "procedural": 55,
+      "styles": 0,
+      "html": 5,
+      "raw_js": 0,
+      "redirects": 15,
+      "csp": 1
+    },
+    "sha256": "bf8478705eb4cc50a8b9d3399ea2b7064f513047146c420209239efc50ad2745"
+  }
+}

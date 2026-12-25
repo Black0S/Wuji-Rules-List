@@ -1,0 +1,64 @@
+{
+  "id": "ubo-tha-0",
+  "source_file": "th-EasyList-Thailand.txt",
+  "source_name": "🇹🇭th: EasyList Thailand",
+  "source_sha256": "80f32628efbf31f109f83952a1d1bb2462dfaff94f0aeb7b2b98a8a93baf06a6",
+  "source_group": "Régions",
+  "source_homepage": "https://github.com/easylist-thailand/easylist-thailand",
+  "source_license": "https://github.com/easylist-thailand/easylist-thailand/blob/master/LICENSE",
+  "source_title": "EasyList Thailand",
+  "source_version": "202612242335",
+  "source_url": "https://raw.githubusercontent.com/easylist-thailand/easylist-thailand/master/subscription/easylist-thailand.txt",
+  "format": "adblock",
+  "converted_at": "2026-12-25T11:29:05+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 1644,
+  "rules_in": 1392,
+  "rules_out": 995,
+  "coverage_pct": 99.5,
+  "breakdown": {
+    "block": 776,
+    "block_document": 0,
+    "block_cookies": 0,
+    "css_display_none": 217,
+    "css_selectors": 608,
+    "ignore_previous_rules": 1,
+    "generichide": 0,
+    "specifichide_domains": 0,
+    "urlblock": 0
+  },
+  "skipped_total": 4,
+  "skipped_reasons": {
+    "selecteur CSS etendu (#?#)": 2,
+    "scriptlet ou filtrage HTML": 2
+  },
+  "notes": {
+    "doublon fusionne": 2,
+    "$redirect traduit en blocage (substitut rejoue par Wuji)": 2,
+    "domaine ignore (joker ou regex dans $domain)": 1
+  },
+  "outputs": [
+    {
+      "file": "Webkit-th-EasyList-Thailand.json",
+      "rules": 995,
+      "bytes": 131507
+    }
+  ],
+  "rules_emitted": 995,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-th-EasyList-Thailand.json",
+    "total": 7,
+    "counts": {
+      "scriptlets": 2,
+      "procedural": 3,
+      "styles": 0,
+      "html": 0,
+      "raw_js": 0,
+      "redirects": 2
+    },
+    "sha256": "101e47d2cb39c0748e7f47d458a3f063430859f351d95b70ffc41f988fed8fa6"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "adguard-spanish-portuguese",
+  "source_file": "es-ar-br-pt-AdGuard-Spanish-Portuguese.txt",
+  "source_name": "🇪🇸es 🇦🇷ar 🇧🇷br 🇵🇹pt: AdGuard Spanish/Portuguese",
+  "source_sha256": "3b90ed717a00454493feddc9e10ebfe9f33753a7246c948d54ccda9ab35f3b31",
+  "source_group": "Régions",
+  "source_homepage": "https://github.com/AdguardTeam/AdguardFilters#adguard-filters",
+  "source_license": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
+  "source_title": "AdGuard Spanish/Portuguese filter",
+  "source_version": "2.0.36.94",
+  "source_url": "https://filters.adtidy.org/extension/ublock/filters/9.txt",
+  "format": "adblock",
+  "converted_at": "2026-12-25T11:29:01+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 6786,
+  "rules_in": 5769,
+  "rules_out": 3731,
+  "coverage_pct": 83.48,
+  "breakdown": {
+    "block": 925,
+    "block_document": 0,
+    "block_cookies": 0,
+    "css_display_none": 2470,
+    "css_selectors": 3556,
+    "ignore_previous_rules": 295,
+    "generichide": 40,
+    "specifichide_domains": 2,
+    "urlblock": 0
+  },
+  "skipped_total": 848,
+  "skipped_reasons": {
+    "scriptlet ou filtrage HTML": 538,
+    "pseudo-classe CSS etendue": 299,
+    "modificateur non supporte: $redirect-rule": 6,
+    "modificateur inconnu: $_": 2,
+    "regle cosmetique entierement exceptee": 1,
+    "directive $badfilter (retractation appliquee)": 1,
+    "caractere de controle dans le selecteur": 1
+  },
+  "notes": {
+    "$redirect traduit en blocage (substitut rejoue par Wuji)": 65,
+    "joker de TLD traduit en if-frame-url (Safari 26+)": 32,
+    "modificateur sans effet sous WebKit: $important": 15,
+    "$domain traduit en if-frame-url (Safari 26+)": 8,
+    "doublon fusionne": 6,
+    "modificateur sans effet sous WebKit: $all": 3,
+    "annexe: portee inexprimable (domaine illisible)": 1
+  },
+  "outputs": [
+    {
+      "file": "Webkit-es-ar-br-pt-AdGuard-Spanish-Portuguese.json",
+      "rules": 3731,
+      "bytes": 640358
+    }
+  ],
+  "rules_emitted": 3731,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-es-ar-br-pt-AdGuard-Spanish-Portuguese.json",
+    "total": 1007,
+    "counts": {
+      "scriptlets": 538,
+      "procedural": 398,
+      "styles": 0,
+      "html": 0,
+      "raw_js": 0,
+      "redirects": 71
+    },
+    "sha256": "ae506cc5c737cefae173b4416c4682353e9178559160310999a3a163789a2799"
+  }
+}
