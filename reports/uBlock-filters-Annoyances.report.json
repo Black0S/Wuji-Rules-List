@@ -1,0 +1,78 @@
+{
+  "id": "ublock-origin-annoyances",
+  "source_file": "uBlock-filters-Annoyances.txt",
+  "source_name": "uBlock filters – Annoyances",
+  "source_sha256": "77de7ddf1971a409e8dc4d237e5335a68e4b55a25584c76cb1270e091acbc7ec",
+  "source_group": "Nuisances",
+  "source_homepage": "https://github.com/uBlockOrigin/uAssets",
+  "source_license": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
+  "source_title": "uBlock₀ filters – Annoyances",
+  "source_version": "",
+  "source_url": "https://ublockorigin.github.io/uAssets/filters/annoyances.txt",
+  "format": "adblock",
+  "converted_at": "2027-01-02T11:24:23+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 7861,
+  "rules_in": 3439,
+  "rules_out": 708,
+  "coverage_pct": 20.99,
+  "breakdown": {
+    "block": 155,
+    "block_document": 0,
+    "block_cookies": 0,
+    "css_display_none": 454,
+    "css_selectors": 469,
+    "ignore_previous_rules": 24,
+    "generichide": 74,
+    "specifichide_domains": 0,
+    "urlblock": 0
+  },
+  "skipped_total": 2693,
+  "skipped_reasons": {
+    "scriptlet ou filtrage HTML": 2059,
+    "pseudo-classe CSS etendue": 585,
+    "modificateur non supporte: $redirect-rule": 24,
+    "modificateur non supporte: $csp": 7,
+    "modificateur non supporte: $uritransform": 5,
+    "modificateur non supporte: $urlskip": 3,
+    "modificateur non supporte: $replace": 3,
+    "modificateur non supporte: $removeparam": 2,
+    "modificateur non supporte: $strict1p": 1,
+    "selecteur CSS etendu (#?#)": 1,
+    "directive $badfilter (retractation appliquee)": 1,
+    "selecteur CSS etendu (#@?#)": 1,
+    "injection de style (non supportee)": 1
+  },
+  "notes": {
+    "$redirect traduit en blocage (substitut rejoue par Wuji)": 23,
+    "joker de TLD traduit en if-frame-url (Safari 26+)": 18,
+    "modificateur sans effet sous WebKit: $important": 2
+  },
+  "outputs": [
+    {
+      "file": "Webkit-uBlock-filters-Annoyances.json",
+      "rules": 708,
+      "bytes": 118025
+    }
+  ],
+  "rules_emitted": 708,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-uBlock-filters-Annoyances.json",
+    "total": 2730,
+    "counts": {
+      "scriptlets": 2031,
+      "procedural": 611,
+      "styles": 0,
+      "html": 29,
+      "raw_js": 0,
+      "csp": 7,
+      "urlskips": 3,
+      "redirects": 47,
+      "removeparams": 2
+    },
+    "sha256": "37e844f2503da08f65a713c82eaa71e2312e57caa731daf906a620bb4dfe62f7"
+  }
+}

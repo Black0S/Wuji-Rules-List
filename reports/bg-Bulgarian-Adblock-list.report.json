@@ -1,0 +1,58 @@
+{
+  "id": "bulgarian",
+  "source_file": "bg-Bulgarian-Adblock-list.txt",
+  "source_name": "🇧🇬bg: Bulgarian Adblock list",
+  "source_sha256": "b3c82fbab8afd0e06ee60b7bb64fa8e73758c854eaf645696dea5d3fffd8141e",
+  "source_group": "Régions",
+  "source_homepage": "https://stanev.org/abp/",
+  "source_license": "",
+  "source_title": "Bulgarian adblock list",
+  "source_version": "",
+  "source_url": "https://stanev.org/abp/adblock_bg.txt",
+  "format": "adblock",
+  "converted_at": "2027-01-02T11:24:19+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 1111,
+  "rules_in": 1093,
+  "rules_out": 834,
+  "coverage_pct": 100.0,
+  "breakdown": {
+    "block": 633,
+    "block_document": 0,
+    "block_cookies": 0,
+    "css_display_none": 182,
+    "css_selectors": 442,
+    "ignore_previous_rules": 17,
+    "generichide": 1,
+    "specifichide_domains": 1,
+    "urlblock": 0
+  },
+  "skipped_total": 0,
+  "skipped_reasons": {},
+  "notes": {
+    "joker de TLD traduit en if-frame-url (Safari 26+)": 1
+  },
+  "outputs": [
+    {
+      "file": "Webkit-bg-Bulgarian-Adblock-list.json",
+      "rules": 834,
+      "bytes": 121251
+    }
+  ],
+  "rules_emitted": 834,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": null,
+    "total": 0,
+    "counts": {
+      "scriptlets": 0,
+      "procedural": 0,
+      "styles": 0,
+      "html": 0,
+      "raw_js": 0
+    },
+    "sha256": ""
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "ubo-fin-0",
+  "source_file": "fi-Adblock-List-for-Finland.txt",
+  "source_name": "🇫🇮fi: Adblock List for Finland",
+  "source_sha256": "2d20001f1858c43560f228f9711bbdd7c8101766a8d43582ab98804f7c597592",
+  "source_group": "Régions",
+  "source_homepage": "https://github.com/finnish-easylist-addition/finnish-easylist-addition",
+  "source_license": "https://unlicense.org/",
+  "source_title": "Adblock List for Finland",
+  "source_version": "",
+  "source_url": "https://raw.githubusercontent.com/finnish-easylist-addition/finnish-easylist-addition/gh-pages/Finland_adb.txt",
+  "format": "adblock",
+  "converted_at": "2027-01-02T11:24:20+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 1332,
+  "rules_in": 1219,
+  "rules_out": 903,
+  "coverage_pct": 88.02,
+  "breakdown": {
+    "block": 174,
+    "block_document": 0,
+    "block_cookies": 0,
+    "css_display_none": 699,
+    "css_selectors": 870,
+    "ignore_previous_rules": 27,
+    "generichide": 2,
+    "specifichide_domains": 0,
+    "urlblock": 0
+  },
+  "skipped_total": 138,
+  "skipped_reasons": {
+    "selecteur CSS etendu (#?#)": 69,
+    "injection de style (non supportee)": 35,
+    "scriptlet ou filtrage HTML": 19,
+    "modificateur inconnu: $rewrite": 8,
+    "pseudo-classe CSS etendue": 6,
+    "modificateur non supporte: $removeparam": 1
+  },
+  "notes": {
+    "$redirect traduit en blocage (substitut rejoue par Wuji)": 3,
+    "$domain abandonne (une seule condition par trigger)": 3,
+    "modificateur sans effet sous WebKit: $important": 1,
+    "doublon fusionne": 1
+  },
+  "outputs": [
+    {
+      "file": "Webkit-fi-Adblock-List-for-Finland.json",
+      "rules": 903,
+      "bytes": 174404
+    }
+  ],
+  "rules_emitted": 903,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-fi-Adblock-List-for-Finland.json",
+    "total": 140,
+    "counts": {
+      "scriptlets": 19,
+      "procedural": 82,
+      "styles": 35,
+      "html": 0,
+      "raw_js": 0,
+      "redirects": 3,
+      "removeparams": 1
+    },
+    "sha256": "717a698d07e1fffdf9ea8c6a6c42db7767768d3d3eb7f05d3c10da1091b1b71d"
+  }
+}

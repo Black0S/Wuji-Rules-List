@@ -1,0 +1,67 @@
+{
+  "id": "adguard-dutch",
+  "source_file": "nl-be-AdGuard-Dutch.txt",
+  "source_name": "🇳🇱nl 🇧🇪be: AdGuard Dutch",
+  "source_sha256": "658ce4be8fe22eb124729e5d2c844e7284b1c8fd48067a8cca46c2cdff2862ef",
+  "source_group": "Régions",
+  "source_homepage": "https://github.com/AdguardTeam/AdguardFilters#adguard-filters",
+  "source_license": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
+  "source_title": "AdGuard Dutch filter",
+  "source_version": "2.0.9.58",
+  "source_url": "https://filters.adtidy.org/extension/ublock/filters/8.txt",
+  "format": "adblock",
+  "converted_at": "2027-01-02T11:24:21+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 2195,
+  "rules_in": 1979,
+  "rules_out": 1847,
+  "coverage_pct": 92.67,
+  "breakdown": {
+    "block": 523,
+    "block_document": 0,
+    "block_cookies": 0,
+    "css_display_none": 1266,
+    "css_selectors": 1254,
+    "ignore_previous_rules": 55,
+    "generichide": 2,
+    "specifichide_domains": 0,
+    "urlblock": 0
+  },
+  "skipped_total": 88,
+  "skipped_reasons": {
+    "pseudo-classe CSS etendue": 59,
+    "scriptlet ou filtrage HTML": 28,
+    "regle cosmetique entierement exceptee": 1
+  },
+  "notes": {
+    "doublon fusionne": 30,
+    "$redirect traduit en blocage (substitut rejoue par Wuji)": 7,
+    "joker de TLD traduit en if-frame-url (Safari 26+)": 2,
+    "modificateur sans effet sous WebKit: $important": 2,
+    "alternation eclatee en 8 regles": 1
+  },
+  "outputs": [
+    {
+      "file": "Webkit-nl-be-AdGuard-Dutch.json",
+      "rules": 1847,
+      "bytes": 289528
+    }
+  ],
+  "rules_emitted": 1847,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-nl-be-AdGuard-Dutch.json",
+    "total": 128,
+    "counts": {
+      "scriptlets": 28,
+      "procedural": 93,
+      "styles": 0,
+      "html": 0,
+      "raw_js": 0,
+      "redirects": 7
+    },
+    "sha256": "521b5c3c339fcdaf0edb33148d8645db2bba5e4708f26f5703f76cb19b58a3e1"
+  }
+}

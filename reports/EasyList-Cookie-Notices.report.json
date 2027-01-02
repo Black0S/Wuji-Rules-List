@@ -1,0 +1,69 @@
+{
+  "id": "easylist-cookie",
+  "source_file": "EasyList-Cookie-Notices.txt",
+  "source_name": "EasyList – Cookie Notices",
+  "source_sha256": "7fa946f0f973e246df7d1bdd0c6373b5872326fdec82a5adb248104d47077afb",
+  "source_group": "Nuisances",
+  "source_homepage": "https://github.com/easylist/easylist#fanboy-lists",
+  "source_license": "",
+  "source_title": "EasyList – Cookie Notices",
+  "source_version": "",
+  "source_url": "https://ublockorigin.github.io/uAssets/thirdparties/easylist-cookies.txt",
+  "format": "adblock",
+  "converted_at": "2027-01-02T11:24:15+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 29262,
+  "rules_in": 28319,
+  "rules_out": 22593,
+  "coverage_pct": 89.48,
+  "breakdown": {
+    "block": 1690,
+    "block_document": 0,
+    "block_cookies": 0,
+    "css_display_none": 20478,
+    "css_selectors": 23225,
+    "ignore_previous_rules": 422,
+    "generichide": 2,
+    "specifichide_domains": 0,
+    "urlblock": 0
+  },
+  "skipped_total": 2697,
+  "skipped_reasons": {
+    "scriptlet ou filtrage HTML": 2469,
+    "pseudo-classe CSS etendue": 165,
+    "selecteur CSS etendu (#?#)": 58,
+    "regle cosmetique entierement exceptee": 2,
+    "injection de style (non supportee)": 2,
+    "joker de TLD avec exclusion": 1
+  },
+  "notes": {
+    "joker de TLD traduit en if-frame-url (Safari 26+)": 30,
+    "$domain traduit en if-frame-url (Safari 26+)": 4,
+    "doublon fusionne": 2,
+    "vers l'annexe: joker de TLD avec exclusion": 1,
+    "modificateur sans effet sous WebKit: $important": 1
+  },
+  "outputs": [
+    {
+      "file": "Webkit-EasyList-Cookie-Notices.json",
+      "rules": 22593,
+      "bytes": 3787706
+    }
+  ],
+  "rules_emitted": 22593,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-EasyList-Cookie-Notices.json",
+    "total": 2976,
+    "counts": {
+      "scriptlets": 2469,
+      "procedural": 505,
+      "styles": 2,
+      "html": 0,
+      "raw_js": 0
+    },
+    "sha256": "d99c10120658741e93c1eff944097c648871de8a05ff3eb61caea20ff1305aa7"
+  }
+}

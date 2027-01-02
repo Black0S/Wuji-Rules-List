@@ -1,0 +1,58 @@
+{
+  "id": "liste-ar",
+  "source_file": "eg-sa-ma-dz-Liste-AR.txt",
+  "source_name": "🇪🇬eg 🇸🇦sa 🇲🇦ma 🇩🇿dz: Liste AR",
+  "source_sha256": "cbe56ecef3917346ea8d6624a436bf88fda30820e6a6518c3be82431a5682933",
+  "source_group": "Régions",
+  "source_homepage": "https://forums.lanik.us/viewforum.php?f=98",
+  "source_license": "",
+  "source_title": "Liste AR",
+  "source_version": "202701021112",
+  "source_url": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
+  "format": "adblock",
+  "converted_at": "2027-01-02T11:24:20+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 1601,
+  "rules_in": 1535,
+  "rules_out": 1263,
+  "coverage_pct": 99.54,
+  "breakdown": {
+    "block": 960,
+    "block_document": 0,
+    "block_cookies": 0,
+    "css_display_none": 274,
+    "css_selectors": 540,
+    "ignore_previous_rules": 27,
+    "generichide": 1,
+    "specifichide_domains": 0,
+    "urlblock": 0
+  },
+  "skipped_total": 6,
+  "skipped_reasons": {
+    "selecteur CSS etendu (#?#)": 6
+  },
+  "notes": {},
+  "outputs": [
+    {
+      "file": "Webkit-eg-sa-ma-dz-Liste-AR.json",
+      "rules": 1263,
+      "bytes": 176221
+    }
+  ],
+  "rules_emitted": 1263,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-eg-sa-ma-dz-Liste-AR.json",
+    "total": 7,
+    "counts": {
+      "scriptlets": 0,
+      "procedural": 7,
+      "styles": 0,
+      "html": 0,
+      "raw_js": 0
+    },
+    "sha256": "c5ae88b79df122da2170d54c7d39d8795a017264ecd59d3a46d172ab924638e8"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "ru-adlist-for-ubo",
+  "source_file": "ru-ua-uz-kz-RU-AdList.txt",
+  "source_name": "🇷🇺ru 🇺🇦ua 🇺🇿uz 🇰🇿kz: RU AdList",
+  "source_sha256": "a7e182e31d3139e60738d84ffec9ea12b33da59846724fe826e65c8672b3ed43",
+  "source_group": "Régions",
+  "source_homepage": "https://forums.lanik.us/viewforum.php?f=102",
+  "source_license": "",
+  "source_title": "RU AdList for uBO only",
+  "source_version": "",
+  "source_url": "https://raw.githubusercontent.com/easylist/ruadlist/master/RuAdList-uBO.txt",
+  "format": "adblock",
+  "converted_at": "2027-01-02T11:24:23+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 33496,
+  "rules_in": 32474,
+  "rules_out": 28354,
+  "coverage_pct": 90.77,
+  "breakdown": {
+    "block": 17374,
+    "block_document": 1,
+    "block_cookies": 0,
+    "css_display_none": 9987,
+    "css_selectors": 11111,
+    "ignore_previous_rules": 834,
+    "generichide": 157,
+    "specifichide_domains": 2,
+    "urlblock": 0
+  },
+  "skipped_total": 2815,
+  "skipped_reasons": {
+    "pseudo-classe CSS etendue": 1094,
+    "selecteur CSS etendu (#?#)": 1005,
+    "scriptlet ou filtrage HTML": 571,
+    "modificateur non supporte: $csp": 63,
+    "inclusions et exclusions de domaine": 32,
+    "modificateur non supporte: $removeparam": 25,
+    "directive $badfilter (retractation appliquee)": 7,
+    "retiree par $badfilter (retractation amont)": 6,
+    "regle cosmetique entierement exceptee": 4,
+    "$domain melange inclusions et exclusions": 3,
+    "accolade litterale (refusee par le parseur WebKit)": 1,
+    "assertion de regex (lookahead / lookbehind)": 1,
+    "modificateur non supporte: $reason": 1,
+    "modificateur inconnu: $responseheader": 1,
+    "modificateur non supporte: $empty": 1
+  },
+  "notes": {
+    "joker de TLD traduit en if-frame-url (Safari 26+)": 204,
+    "vers l'annexe: inclusions et exclusions de domaine": 32,
+    "$redirect traduit en blocage (substitut rejoue par Wuji)": 21,
+    "modificateur sans effet sous WebKit: $important": 9,
+    "doublon fusionne": 7,
+    "selecteur generique couteux deplace vers l'annexe": 4,
+    "alternation eclatee en 3 regles": 2,
+    "$specifichide sur un chemin: non exprimable, ignore": 2,
+    "alternation eclatee en 8 regles": 1,
+    "$domain abandonne (une seule condition par trigger)": 1,
+    "annexe: ##^responseheader() sans effet dans WebKit": 1
+  },
+  "outputs": [
+    {
+      "file": "Webkit-ru-ua-uz-kz-RU-AdList.json",
+      "rules": 28354,
+      "bytes": 4172429
+    }
+  ],
+  "rules_emitted": 28354,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-ru-ua-uz-kz-RU-AdList.json",
+    "total": 3000,
+    "counts": {
+      "scriptlets": 570,
+      "procedural": 2319,
+      "styles": 0,
+      "html": 2,
+      "raw_js": 0,
+      "csp": 63,
+      "removeparams": 25,
+      "redirects": 21
+    },
+    "sha256": "c81503102abe678eb03464ed1ce5cb6646b9551060a53434a2321ebd0f67d43c"
+  }
+}

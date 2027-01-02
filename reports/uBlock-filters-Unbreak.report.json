@@ -1,0 +1,81 @@
+{
+  "id": "ublock-origin-unbreak",
+  "source_file": "uBlock-filters-Unbreak.txt",
+  "source_name": "uBlock filters – Unbreak",
+  "source_sha256": "91d1d342bf1b1a4bb15145d0a5b3055506332ae7b74c95ced947838e3a4f092d",
+  "source_group": "uBlock Origin",
+  "source_homepage": "https://github.com/uBlockOrigin/uAssets",
+  "source_license": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
+  "source_title": "uBlock filters – Unbreak",
+  "source_version": "",
+  "source_url": "https://ublockorigin.github.io/uAssets/filters/unbreak.txt",
+  "format": "adblock",
+  "converted_at": "2027-01-02T11:24:24+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 6039,
+  "rules_in": 2556,
+  "rules_out": 1639,
+  "coverage_pct": 65.06,
+  "breakdown": {
+    "block": 389,
+    "block_document": 0,
+    "block_cookies": 0,
+    "css_display_none": 61,
+    "css_selectors": 86,
+    "ignore_previous_rules": 1177,
+    "generichide": 11,
+    "specifichide_domains": 0,
+    "urlblock": 0
+  },
+  "skipped_total": 756,
+  "skipped_reasons": {
+    "scriptlet ou filtrage HTML": 320,
+    "directive $badfilter (retractation appliquee)": 215,
+    "modificateur non supporte: $redirect-rule": 99,
+    "pseudo-classe CSS etendue": 68,
+    "modificateur non supporte: $cname": 28,
+    "modificateur non supporte: $removeparam": 10,
+    "modificateur non supporte: $csp": 3,
+    "selecteur CSS etendu (#@?#)": 2,
+    "modificateur inconnu: $rewrite": 2,
+    "modificateur non supporte: $to": 2,
+    "modificateur non supporte: $strict1p": 2,
+    "modificateur non supporte: $inline-script": 1,
+    "modificateur non supporte: $permissions": 1,
+    "modificateur non supporte: $replace": 1,
+    "$domain melange inclusions et exclusions": 1,
+    "modificateur non supporte: $strict3p": 1
+  },
+  "notes": {
+    "$redirect traduit en blocage (substitut rejoue par Wuji)": 243,
+    "modificateur sans effet sous WebKit: $important": 144,
+    "$domain traduit en if-frame-url (Safari 26+)": 17,
+    "modificateur sans effet sous WebKit: $all": 1
+  },
+  "outputs": [
+    {
+      "file": "Webkit-uBlock-filters-Unbreak.json",
+      "rules": 1639,
+      "bytes": 316823
+    }
+  ],
+  "rules_emitted": 1639,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-uBlock-filters-Unbreak.json",
+    "total": 881,
+    "counts": {
+      "scriptlets": 309,
+      "procedural": 201,
+      "styles": 0,
+      "html": 17,
+      "raw_js": 0,
+      "removeparams": 10,
+      "redirects": 341,
+      "csp": 3
+    },
+    "sha256": "a4638821b52618efa34b58c8f735e9fc41b681d7de6f1bc80ef7478433270b25"
+  }
+}

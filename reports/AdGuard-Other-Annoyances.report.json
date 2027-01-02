@@ -1,0 +1,72 @@
+{
+  "id": "adguard-other-annoyances",
+  "source_file": "AdGuard-Other-Annoyances.txt",
+  "source_name": "AdGuard – Other Annoyances",
+  "source_sha256": "e240fd23c5585905813ff38a6f9463813d9a76da98b2437942047b40e89d0980",
+  "source_group": "Nuisances",
+  "source_homepage": "https://github.com/AdguardTeam/AdguardFilters#adguard-filters",
+  "source_license": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
+  "source_title": "AdGuard Other Annoyances filter",
+  "source_version": "2.0.51.85",
+  "source_url": "https://filters.adtidy.org/extension/ublock/filters/21.txt",
+  "format": "adblock",
+  "converted_at": "2027-01-02T11:24:13+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 11776,
+  "rules_in": 8661,
+  "rules_out": 5305,
+  "coverage_pct": 77.39,
+  "breakdown": {
+    "block": 564,
+    "block_document": 0,
+    "block_cookies": 0,
+    "css_display_none": 4736,
+    "css_selectors": 6135,
+    "ignore_previous_rules": 4,
+    "generichide": 0,
+    "specifichide_domains": 0,
+    "urlblock": 0
+  },
+  "skipped_total": 1971,
+  "skipped_reasons": {
+    "pseudo-classe CSS etendue": 1042,
+    "scriptlet ou filtrage HTML": 918,
+    "inclusions et exclusions de domaine": 5,
+    "modificateur non supporte: $removeparam": 3,
+    "injection de style (non supportee)": 2,
+    "directive $badfilter (retractation appliquee)": 1
+  },
+  "notes": {
+    "joker de TLD traduit en if-frame-url (Safari 26+)": 113,
+    "modificateur sans effet sous WebKit: $important": 5,
+    "vers l'annexe: inclusions et exclusions de domaine": 5,
+    "alternation eclatee en 8 regles": 1,
+    "alternation eclatee en 6 regles": 1,
+    "alternation eclatee en 4 regles": 1,
+    "$domain traduit en if-frame-url (Safari 26+)": 1
+  },
+  "outputs": [
+    {
+      "file": "Webkit-AdGuard-Other-Annoyances.json",
+      "rules": 5305,
+      "bytes": 1208817
+    }
+  ],
+  "rules_emitted": 5305,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-AdGuard-Other-Annoyances.json",
+    "total": 1972,
+    "counts": {
+      "scriptlets": 918,
+      "procedural": 1051,
+      "styles": 0,
+      "html": 0,
+      "raw_js": 0,
+      "removeparams": 3
+    },
+    "sha256": "7a865c8d7fd7d2443bda916a7804f4465eb50fd2b54f9716cca3de57ba886079"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "adguard-mobile-app-banners",
+  "source_file": "AdGuard-Mobile-App-Banners.txt",
+  "source_name": "AdGuard – Mobile App Banners",
+  "source_sha256": "2a3a5e493faaacb32132c24b844ac9e97e08b93cc8981b6f7e16f7e8ceae3818",
+  "source_group": "Nuisances",
+  "source_homepage": "https://github.com/AdguardTeam/AdguardFilters#adguard-filters",
+  "source_license": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
+  "source_title": "AdGuard Mobile App Banners filter",
+  "source_version": "2.0.35.47",
+  "source_url": "https://filters.adtidy.org/extension/ublock/filters/20.txt",
+  "format": "adblock",
+  "converted_at": "2027-01-02T11:24:12+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 5987,
+  "rules_in": 5661,
+  "rules_out": 4246,
+  "coverage_pct": 81.36,
+  "breakdown": {
+    "block": 172,
+    "block_document": 0,
+    "block_cookies": 0,
+    "css_display_none": 4066,
+    "css_selectors": 4427,
+    "ignore_previous_rules": 7,
+    "generichide": 0,
+    "specifichide_domains": 0,
+    "urlblock": 0
+  },
+  "skipped_total": 1046,
+  "skipped_reasons": {
+    "pseudo-classe CSS etendue": 788,
+    "scriptlet ou filtrage HTML": 253,
+    "injection de style (non supportee)": 2,
+    "modificateur non supporte: $removeparam": 1,
+    "regle cosmetique entierement exceptee": 1,
+    "ancre `|` en milieu de motif": 1
+  },
+  "notes": {
+    "joker de TLD traduit en if-frame-url (Safari 26+)": 95,
+    "doublon fusionne": 5
+  },
+  "outputs": [
+    {
+      "file": "Webkit-AdGuard-Mobile-App-Banners.json",
+      "rules": 4246,
+      "bytes": 853870
+    }
+  ],
+  "rules_emitted": 4246,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-AdGuard-Mobile-App-Banners.json",
+    "total": 1048,
+    "counts": {
+      "scriptlets": 253,
+      "procedural": 794,
+      "styles": 0,
+      "html": 0,
+      "raw_js": 0,
+      "removeparams": 1
+    },
+    "sha256": "bbd954bea6ce496182cbf7e5a1a820204ea74964e5d6d7642f77496aa6ef6287"
+  }
+}

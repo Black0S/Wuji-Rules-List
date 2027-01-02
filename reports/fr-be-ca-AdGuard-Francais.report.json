@@ -1,0 +1,75 @@
+{
+  "id": "adguard-french",
+  "source_file": "fr-be-ca-AdGuard-Francais.txt",
+  "source_name": "🇫🇷fr 🇧🇪be 🇨🇦ca: AdGuard Français",
+  "source_sha256": "bf1e091cb74a4a1ba9ea5bb780d941cf9dc5e70ffadb4a3bd1a2ecfaa35b635a",
+  "source_group": "Régions",
+  "source_homepage": "https://github.com/AdguardTeam/AdguardFilters#adguard-filters",
+  "source_license": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
+  "source_title": "AdGuard French filter",
+  "source_version": "2.0.58.67",
+  "source_url": "https://filters.adtidy.org/extension/ublock/filters/16.txt",
+  "format": "adblock",
+  "converted_at": "2027-01-02T11:24:20+00:00",
+  "profile": "Safari 26+",
+  "document_policy": "guard",
+  "lines_total": 17536,
+  "rules_in": 16552,
+  "rules_out": 13767,
+  "coverage_pct": 95.66,
+  "breakdown": {
+    "block": 11122,
+    "block_document": 0,
+    "block_cookies": 0,
+    "css_display_none": 2110,
+    "css_selectors": 4177,
+    "ignore_previous_rules": 524,
+    "generichide": 10,
+    "specifichide_domains": 1,
+    "urlblock": 0
+  },
+  "skipped_total": 535,
+  "skipped_reasons": {
+    "pseudo-classe CSS etendue": 172,
+    "scriptlet ou filtrage HTML": 171,
+    "directive $badfilter (retractation appliquee)": 145,
+    "retiree par $badfilter (retractation amont)": 29,
+    "modificateur non supporte: $csp": 10,
+    "modificateur inconnu: $_": 3,
+    "regle cosmetique entierement exceptee": 3,
+    "modificateur non supporte: $redirect-rule": 1,
+    "modificateur non supporte: $removeparam": 1
+  },
+  "notes": {
+    "$redirect traduit en blocage (substitut rejoue par Wuji)": 54,
+    "doublon fusionne": 25,
+    "modificateur sans effet sous WebKit: $important": 20,
+    "$domain traduit en if-frame-url (Safari 26+)": 10,
+    "joker de TLD traduit en if-frame-url (Safari 26+)": 10
+  },
+  "outputs": [
+    {
+      "file": "Webkit-fr-be-ca-AdGuard-Francais.json",
+      "rules": 13767,
+      "bytes": 1851957
+    }
+  ],
+  "rules_emitted": 13767,
+  "published": true,
+  "unpublished_reason": null,
+  "extended": {
+    "file": "extended/Extended-fr-be-ca-AdGuard-Francais.json",
+    "total": 568,
+    "counts": {
+      "scriptlets": 171,
+      "procedural": 331,
+      "styles": 0,
+      "html": 0,
+      "raw_js": 0,
+      "redirects": 55,
+      "removeparams": 1,
+      "csp": 10
+    },
+    "sha256": "5362b13fb19a4022b598be8147fbf391863974c6a34b21047e1c62f229ddef0d"
+  }
+}
